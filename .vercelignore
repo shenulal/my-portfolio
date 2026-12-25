@@ -1,0 +1,19 @@
+# Source, tooling and working files: only the built site is deployed.
+/src
+/scripts
+/tests
+/3d
+/backup
+/templates
+/node_modules
+/.claude
+/package.json
+/package-lock.json
+/index_bak.html
+
+# Personal working files kept in this folder but never linked from the site.
+/*.docx
+/*.jpeg
+/*.png
+/Shenulal_Prasanna_Bhaskaran_vcard_qr.svg
+.DS_Store

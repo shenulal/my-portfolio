@@ -1,0 +1,52 @@
+/* Reference architecture: the model stays pinned while the layers scroll past */
+.arch { border-block-start: 1px solid var(--line); }
+.arch__intro, .arch__scroller { max-width: var(--page); margin-inline: auto; padding-inline: var(--gutter); }
+.arch__intro { padding-block: var(--space-section) 1rem; }
+.arch__intro h2 { font-size: var(--text-2xl); font-weight: 800; font-stretch: 70%; line-height: 0.95; }
+.arch__intro p { margin-block-start: 1.25rem; max-width: 40rem; color: var(--paper-dim); font-size: var(--text-lg); line-height: 1.45; }
+
+.arch__scroller { display: grid; grid-template-columns: minmax(0, 1fr); }
+.arch__sticky {
+  position: sticky; inset-block-start: var(--nav-height); z-index: 2;
+  height: 44svh; margin-inline: calc(var(--gutter) * -1); padding-inline: var(--gutter);
+  background: linear-gradient(var(--ink) 88%, transparent);
+}
+.arch__sticky .stage { aspect-ratio: auto; height: 100%; }
+.arch__sticky .stage canvas, .arch__sticky .stage__poster {
+  /* the zoomed model runs past the canvas; fade it out instead of cutting it */
+  -webkit-mask-image: radial-gradient(ellipse 70% 68% at 50% 50%, #000 58%, transparent 100%);
+  mask-image: radial-gradient(ellipse 70% 68% at 50% 50%, #000 58%, transparent 100%);
+}
+
+.arch__steps { counter-reset: none; padding-block-end: var(--space-section); }
+.arch-step {
+  --layer: var(--signal);
+  display: grid; align-content: start; gap: 0.6rem; min-height: 46svh;
+  padding-block: 2rem; padding-inline-start: 1.25rem; border-inline-start: 2px solid var(--line);
+  transition: opacity var(--duration-normal), border-color var(--duration-normal);
+}
+.arch-step--experience { --layer: var(--layer-experience); }
+.arch-step--edge { --layer: var(--layer-edge); }
+.arch-step--services { --layer: var(--layer-services); }
+.arch-step--events { --layer: var(--layer-events); }
+.arch-step--data { --layer: var(--layer-data); }
+.arch-step--platform { --layer: var(--layer-platform); }
+.arch-step--security { --layer: var(--brass); }
+.arch-step__index { font: 800 clamp(3rem, 2rem + 4vw, 5.5rem)/0.9 var(--font-display); font-stretch: 66%; color: var(--layer); font-variant-numeric: tabular-nums; }
+.arch-step h3 { font-size: var(--text-xl); font-stretch: 84%; }
+.arch-step__note { color: var(--layer); font-size: var(--text-sm); }
+.arch-step ul { margin-block-start: 0.75rem; max-width: 26rem; }
+.arch-step li { padding-block: 0.55rem; border-block-start: 1px solid var(--line); color: var(--paper-dim); }
+.arch-step.is-active { border-color: var(--layer); }
+
+/* only dim inactive layers once the script is driving the model */
+.arch.is-enhanced .arch-step { opacity: 0.32; }
+.arch.is-enhanced .arch-step.is-active { opacity: 1; }
+.arch.is-enhanced .arch-step.is-active li { color: var(--paper); }
+
+@media (min-width: 62.5em) {
+  .arch__scroller { grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 0 clamp(2rem, 5vw, 5rem); }
+  .arch__sticky { height: calc(100svh - var(--nav-height)); margin-inline: 0; padding: 1.5rem 0; background: none; }
+  .arch-step { min-height: 72svh; padding-inline-start: 2rem; align-content: center; }
+  .arch-step:last-child { min-height: 88svh; }
+}

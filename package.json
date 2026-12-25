@@ -1,0 +1,23 @@
+{
+  "name": "shenulal-portfolio",
+  "private": true,
+  "type": "module",
+  "description": "Static portfolio site. index.html and js/scene.bundle.js are generated - see scripts/.",
+  "scripts": {
+    "site": "node scripts/build-site.mjs",
+    "scene": "node scripts/build-scene.mjs",
+    "build:all": "node scripts/build-site.mjs && node scripts/build-scene.mjs",
+    "model": "node scripts/optimize-model.mjs",
+    "preview": "node scripts/serve.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  },
+  "devDependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "esbuild": "^0.28.2",
+    "meshoptimizer": "^1.3.0",
+    "three": "^0.188.0"
+  }
+}

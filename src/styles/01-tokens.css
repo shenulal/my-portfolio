@@ -1,0 +1,77 @@
+/* Design tokens. Palette is taken from the 3D model: cyan light seams, brass security ring. */
+@font-face {
+  font-family: "Archivo";
+  src: url("assets/fonts/archivo-latin-var.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "IBM Plex Sans";
+  src: url("assets/fonts/ibm-plex-sans-latin.woff2") format("woff2");
+  font-weight: 100 700;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  src: url("assets/fonts/ibm-plex-sans-arabic-400.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  src: url("assets/fonts/ibm-plex-sans-arabic-600.woff2") format("woff2");
+  font-weight: 600 800;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+
+:root {
+  --ink: #071020;
+  --ink-raised: #0c1a30;
+  --ink-sunken: #040a15;
+  --paper: #e9eff7;
+  --paper-dim: #a3b3ca;
+  --signal: #5cd2ff;
+  --brass: #e8b04a;
+  --brass-ink: #1a1304;
+  --whatsapp: #25d366;
+  --line: rgb(150 190 235 / 0.16);
+  --line-strong: rgb(150 190 235 / 0.38);
+
+  /* one colour per architecture layer, matching the model's light seams */
+  --layer-experience: #9ae6ff;
+  --layer-edge: #38bdf8;
+  --layer-services: #22d3ee;
+  --layer-events: #2dd4bf;
+  --layer-data: #6ea0ff;
+  --layer-platform: #8b95ff;
+
+  --font-display: "Archivo", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans", "IBM Plex Sans Arabic", system-ui, sans-serif;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+  --text-lg: clamp(1.2rem, 1.1rem + 0.5vw, 1.5rem);
+  --text-xl: clamp(1.6rem, 1.3rem + 1.3vw, 2.375rem);
+  --text-2xl: clamp(2.4rem, 1.5rem + 4.4vw, 5.25rem);
+  --text-hero: clamp(3.1rem, 1.2rem + 8.2vw, 8rem);
+
+  --gutter: clamp(1.25rem, 0.5rem + 3.6vw, 4rem);
+  --space-section: clamp(4.5rem, 3rem + 6vw, 9rem);
+  --rail: 15rem;
+  --page: 90rem;
+  --nav-height: 4.25rem;
+
+  --radius-slab: 16px;
+  --radius-control: 8px;
+
+  --duration-fast: 150ms;
+  --duration-normal: 320ms;
+  --duration-slow: 900ms;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}

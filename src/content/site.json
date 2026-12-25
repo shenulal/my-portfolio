@@ -1,0 +1,624 @@
+{
+  "summary": "A technology leader and hands-on architect with over two decades turning complex problems into elegant, production-grade systems. My work spans the full spectrum of modern engineering — from cloud-native and microservices architecture to applied AI, agentic systems, IoT and blockchain. I set technical vision and governance, architect multi-tenant platforms end to end, and run a dedicated R&D practice that brings generative and agentic AI into real, shippable products. Equally at home authoring a solution-design document, reviewing architecture for a high-value bid, or writing the code myself, I pair strategic thinking with deep engineering craft — and a relentless curiosity for what emerging technology makes newly possible.",
+  "stats": [
+    {
+      "n": "20+",
+      "l": "Years in Technology"
+    },
+    {
+      "n": "60+",
+      "l": "Open-Source Repos"
+    },
+    {
+      "n": "12+",
+      "l": "Flagship Platforms"
+    },
+    {
+      "n": "UAE · GCC",
+      "l": "Delivery Footprint"
+    }
+  ],
+  "competencies": [
+    {
+      "title": "IT Leadership & Strategy",
+      "desc": "Aligning technology roadmaps and engineering budgets with business goals across the UAE & GCC."
+    },
+    {
+      "title": "Solution Architecture",
+      "desc": "Multi-tenant, microservices and modular-monolith systems balanced for scale, security and cost."
+    },
+    {
+      "title": "Applied AI & R&D",
+      "desc": "Generative and agentic AI, LLM orchestration, RAG systems and AI-accelerated delivery."
+    },
+    {
+      "title": "IoT & Telematics",
+      "desc": "Fleet, diagnostics, ADAS and real-time device platforms built for the field."
+    },
+    {
+      "title": "Security & Compliance",
+      "desc": "NCA ECC, UAE PDPL and GCC data-residency; audits, hardening and zero-trust practices."
+    },
+    {
+      "title": "Pre-Sales & Delivery",
+      "desc": "RFP analysis, effort estimation, proposal authoring and end-to-end delivery ownership."
+    }
+  ],
+  "services": [
+    {
+      "title": "Fractional / Interim CTO",
+      "desc": "Senior technology leadership on demand — strategy, roadmap, team structure, vendor governance and board-level reporting.",
+      "points": [
+        "Technology strategy & roadmap",
+        "Engineering organisation design",
+        "Vendor & budget governance"
+      ]
+    },
+    {
+      "title": "Architecture Review & Design",
+      "desc": "Independent review or green-field design of platforms for scale, security, resilience and cost.",
+      "points": [
+        "Solution & cloud architecture",
+        "Microservices & event-driven design",
+        "Security & compliance alignment"
+      ]
+    },
+    {
+      "title": "AI Strategy & Agentic Build",
+      "desc": "From use-case discovery to production — GenAI, RAG and multi-agent systems wired into real workflows.",
+      "points": [
+        "AI readiness & use-case roadmap",
+        "RAG & agentic system build",
+        "LLMOps, evaluation & guardrails"
+      ]
+    },
+    {
+      "title": "Bid & RFP Technical Leadership",
+      "desc": "Winning technical responses for government and enterprise tenders — solution, estimate and delivery plan.",
+      "points": [
+        "RFP analysis & solutioning",
+        "Effort estimation & costing",
+        "Proposal & architecture authoring"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "name": "Government & Public Sector"
+    },
+    {
+      "name": "Banking & Insurance"
+    },
+    {
+      "name": "Logistics & Fleet"
+    },
+    {
+      "name": "Telematics & Mobility"
+    },
+    {
+      "name": "Culture & Heritage"
+    },
+    {
+      "name": "Sports & Leisure"
+    },
+    {
+      "name": "Marketplaces & Retail"
+    },
+    {
+      "name": "Agri-Tech"
+    }
+  ],
+  "experience": [
+    {
+      "period": "Jan 2026 — Present",
+      "role": "Chief Technology & Innovation Officer",
+      "company": "HelloPixels LLC",
+      "location": "Dubai, UAE",
+      "points": [
+        "Define and execute the technology, innovation and digital-transformation strategy across the UAE & GCC.",
+        "Lead the end-to-end engineering, product and delivery organisation — architects, developers, DevOps, QA and design.",
+        "Drive an applied-AI R&D programme: generative & agentic AI, LLM orchestration and AI-accelerated delivery.",
+        "Act as lead Solutions Architect on flagship enterprise web, mobile, AI, IoT and integration platforms.",
+        "Lead pre-sales and bid engineering for government, BFSI and logistics clients across the UAE & KSA.",
+        "Champion compliance with NCA ECC, UAE PDPL and GCC data-residency requirements across deliveries."
+      ]
+    },
+    {
+      "period": "Jan 2011 — Dec 2025",
+      "role": "IT Manager",
+      "company": "V Zone International LLC",
+      "location": "Dubai, UAE",
+      "points": [
+        "Spearheaded R&D in IoT & Telematics, delivering products that set new industry benchmarks.",
+        "Planned, deployed and managed scalable IT infrastructure with high availability and minimal downtime.",
+        "Led enterprise ERP, CRM, fleet-management and analytics implementations end-to-end.",
+        "Established cybersecurity protocols, security audits and data-protection compliance.",
+        "Built and mentored high-performing, cross-functional IT teams."
+      ]
+    },
+    {
+      "period": "Sep 2009 — Dec 2010",
+      "role": "Senior Software Engineer",
+      "company": "UST Global",
+      "location": "Thiruvananthapuram, India",
+      "points": [
+        "Led design and development of complex .NET solutions with strong architecture and code quality.",
+        "Built and optimised SQL Server databases — T-SQL, ETL, indexing and data models.",
+        "Mentored junior developers and championed agile delivery."
+      ]
+    },
+    {
+      "period": "Aug 2008 — Sep 2009",
+      "role": "Software Engineer",
+      "company": "Dimensions Logisoft",
+      "location": "Thiruvananthapuram, India",
+      "points": [
+        "Built ASP.NET / C# web applications and SQL Server data layers.",
+        "Contributed to code reviews, QA and technical documentation."
+      ]
+    },
+    {
+      "period": "Dec 2005 — Aug 2008",
+      "role": "Software Engineer",
+      "company": "Raizel Consulting",
+      "location": "Thiruvananthapuram, India",
+      "points": [
+        "Developed ASP.NET web interfaces and SQL Server components.",
+        "Integrated client and server functionality; debugging and support."
+      ]
+    },
+    {
+      "period": "Jun 2004 — Dec 2005",
+      "role": "Junior ETL Developer",
+      "company": "Anthesis Technologies",
+      "location": "Bangalore, India",
+      "points": [
+        "Built ETL pipelines with Informatica PowerCenter across Oracle and SQL Server.",
+        "Wrote SQL for extraction, transformation and data-quality checks."
+      ]
+    }
+  ],
+  "signature": [
+    {
+      "title": "Solution Architecture",
+      "desc": "Designing multi-tenant, event-driven and microservices platforms with clean, domain-driven boundaries — balanced for scale, security, observability and cost.",
+      "tags": [
+        "Microservices",
+        "Event-Driven",
+        "Domain-Driven Design",
+        "Modular Monolith",
+        "Multi-Tenant SaaS",
+        "CQRS",
+        "API Gateway",
+        "Clean Architecture",
+        "Platform Engineering",
+        "Serverless & Edge"
+      ]
+    },
+    {
+      "title": "AI & Agentic Systems",
+      "desc": "Engineering the modern AI stack end to end — multi-agent and agentic systems, generative AI, RAG knowledge platforms, LLM orchestration and MCP tool-servers that turn frontier models into autonomous, production-grade products.",
+      "tags": [
+        "Multi-Agent Systems",
+        "Agentic RAG",
+        "GraphRAG",
+        "Model Context Protocol (MCP)",
+        "Agent-to-Agent (A2A)",
+        "Claude Agent SDK",
+        "OpenAI Agents SDK",
+        "LangGraph",
+        "CrewAI",
+        "AutoGen",
+        "Computer-Use Agents",
+        "Generative AI",
+        "Fine-Tuning (LoRA)",
+        "LLMOps & Evals",
+        "Guardrails"
+      ]
+    },
+    {
+      "title": "Blockchain & Web3",
+      "desc": "Smart-contract systems and decentralised apps — ERC-20/721 marketplaces, on-chain logic and IPFS storage across EVM and Solana ecosystems.",
+      "tags": [
+        "Solidity",
+        "Ethereum",
+        "Layer-2 (Base, Arbitrum)",
+        "Polygon",
+        "Solana",
+        "Account Abstraction",
+        "Tokenisation (RWA)",
+        "Decentralised Identity",
+        "Hardhat",
+        "Ethers.js",
+        "IPFS"
+      ]
+    }
+  ],
+  "skillGroups": [
+    {
+      "name": "Agentic AI Frameworks",
+      "items": [
+        "LangGraph",
+        "LangChain",
+        "CrewAI",
+        "AutoGen",
+        "LlamaIndex",
+        "Claude Agent SDK",
+        "OpenAI Agents SDK",
+        "MCP",
+        "A2A"
+      ]
+    },
+    {
+      "name": "GenAI & Foundation Models",
+      "items": [
+        "Claude",
+        "GPT",
+        "Gemini",
+        "Llama",
+        "Mistral",
+        "Phi",
+        "Whisper",
+        "Stable Diffusion",
+        "Hugging Face"
+      ]
+    },
+    {
+      "name": "LLMOps & Evaluation",
+      "items": [
+        "LangSmith",
+        "Langfuse",
+        "Ragas",
+        "Guardrails",
+        "Prompt Engineering",
+        "LoRA Fine-Tuning",
+        "Semantic Caching"
+      ]
+    },
+    {
+      "name": "AI-Native Engineering",
+      "items": [
+        "Claude Code",
+        "Cursor",
+        "GitHub Copilot",
+        "v0",
+        "Lovable",
+        "Spec-Driven Development"
+      ]
+    },
+    {
+      "name": "Languages",
+      "items": [
+        "C#",
+        "Python",
+        "TypeScript",
+        "Go",
+        "Rust",
+        "SQL",
+        "Kotlin",
+        "Elixir"
+      ]
+    },
+    {
+      "name": "Frontend",
+      "items": [
+        "React",
+        "Next.js",
+        "Vue.js",
+        "SvelteKit",
+        "Astro",
+        "Blazor",
+        "Tailwind CSS",
+        "Flutter"
+      ]
+    },
+    {
+      "name": "Backend & APIs",
+      "items": [
+        ".NET Core",
+        "FastAPI",
+        "Node.js",
+        "GraphQL",
+        "gRPC",
+        "REST",
+        "Microservices",
+        "Webhooks"
+      ]
+    },
+    {
+      "name": "Data, Vector & Streaming",
+      "items": [
+        "PostgreSQL",
+        "pgvector",
+        "Pinecone",
+        "Neo4j",
+        "MongoDB",
+        "Redis",
+        "Apache Kafka",
+        "Spark",
+        "Apache Iceberg",
+        "Elasticsearch"
+      ]
+    },
+    {
+      "name": "Cloud, Platform & Edge",
+      "items": [
+        "AWS",
+        "Azure",
+        "GCP",
+        "Vercel",
+        "Cloudflare Workers",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "Argo CD",
+        "OpenTelemetry"
+      ]
+    },
+    {
+      "name": "Data & ML Ops",
+      "items": [
+        "Apache Airflow",
+        "Databricks",
+        "MLflow",
+        "TensorFlow",
+        "PyTorch",
+        "Scikit-Learn"
+      ]
+    },
+    {
+      "name": "IoT & Telematics",
+      "items": [
+        "MQTT",
+        "Node-RED",
+        "WebRTC",
+        "CANBUS",
+        "Raspberry Pi",
+        "Arduino",
+        "MQTTnet"
+      ]
+    },
+    {
+      "name": "Security & Compliance",
+      "items": [
+        "Keycloak",
+        "OAuth 2.0 / OIDC",
+        "Zero-Trust",
+        "Post-Quantum Readiness",
+        "ISO 42001",
+        "UAE PDPL",
+        "NCA ECC",
+        "SonarQube"
+      ]
+    }
+  ],
+  "archLayers": [
+    {
+      "name": "Experience",
+      "items": [
+        "Web apps",
+        "Mobile apps",
+        "Partner portals",
+        "IoT & devices",
+        "Conversational AI"
+      ],
+      "n": "01"
+    },
+    {
+      "name": "Edge & Identity",
+      "items": [
+        "API Gateway",
+        "CDN / WAF",
+        "Keycloak SSO",
+        "OAuth 2.0 / OIDC",
+        "Rate limiting"
+      ],
+      "n": "02"
+    },
+    {
+      "name": "Services & Agents",
+      "items": [
+        "Domain microservices",
+        "AI agent orchestrator",
+        "MCP tool-servers",
+        "Workflow engine",
+        "Rules engine"
+      ],
+      "n": "03"
+    },
+    {
+      "name": "Event Backbone",
+      "items": [
+        "Apache Kafka",
+        "Event sourcing",
+        "CQRS",
+        "Webhooks",
+        "Async integration"
+      ],
+      "n": "04"
+    },
+    {
+      "name": "Data & AI",
+      "items": [
+        "PostgreSQL",
+        "Lakehouse",
+        "Vector database",
+        "Feature store",
+        "Analytics & BI"
+      ],
+      "n": "05"
+    },
+    {
+      "name": "Platform",
+      "items": [
+        "Kubernetes",
+        "Terraform",
+        "GitOps CI/CD",
+        "OpenTelemetry",
+        "FinOps"
+      ],
+      "n": "06"
+    }
+  ],
+  "archSide": [
+    "Zero-trust security",
+    "UAE PDPL",
+    "NCA ECC",
+    "GCC data residency",
+    "Audit & logging",
+    "AI governance"
+  ],
+  "projects": [
+    {
+      "badge": "AI · SaaS",
+      "name": "Clarity",
+      "desc": "AI meeting assistant that transcribes calls and extracts decisions and action items, ready to sync to project tools.",
+      "stack": [
+        "Next.js 14",
+        "OpenAI Whisper",
+        "GPT-4",
+        "Prisma"
+      ],
+      "url": "https://github.com/shenulal/clarity"
+    },
+    {
+      "badge": "AI · Risk",
+      "name": "AIRI",
+      "desc": "AI Insights & Risk Intelligence platform — ingests company data for sentiment, risk scoring and RAG executive summaries.",
+      "stack": [
+        "FastAPI",
+        "Elasticsearch",
+        "RAG",
+        "React"
+      ],
+      "url": "https://github.com/shenulal/AIRI"
+    },
+    {
+      "badge": "AI · Decisions",
+      "name": "LifeEcho AI",
+      "desc": "Predictive decision companion that generates and visualises future scenarios before you commit to a choice.",
+      "stack": [
+        "FastAPI",
+        "GPT-4",
+        "Next.js",
+        "Recharts"
+      ],
+      "url": "https://github.com/shenulal/LifeEcho-AI"
+    },
+    {
+      "badge": "Mobile · AI",
+      "name": "PocketGenie",
+      "desc": "Offline-first mobile productivity assistant with semantic search and AI task prioritisation.",
+      "stack": [
+        "Flutter",
+        "FastAPI",
+        "Milvus"
+      ],
+      "url": "https://github.com/shenulal/PocketGenie"
+    },
+    {
+      "badge": "Big Data",
+      "name": "SmartCity Data Platform",
+      "desc": "End-to-end IoT big-data pipeline: ingest → process → warehouse → visualise across streaming and batch.",
+      "stack": [
+        "Kafka",
+        "Spark",
+        "Hive",
+        "Airflow"
+      ],
+      "url": "https://github.com/shenulal/SmartCity-Data-Platform"
+    },
+    {
+      "badge": "Blockchain",
+      "name": "EduChainNFT",
+      "desc": "Full ERC-20 / ERC-721 NFT marketplace on Ethereum with IPFS metadata and Hardhat test coverage.",
+      "stack": [
+        "Solidity",
+        "Ethers.js",
+        "Hardhat",
+        "IPFS"
+      ],
+      "url": "https://github.com/shenulal/EduChainNFT"
+    }
+  ],
+  "cases": [
+    {
+      "name": "Clarity",
+      "tag": "AI · SaaS",
+      "challenge": "Teams lose decisions and follow-ups across long meetings and scattered notes.",
+      "approach": "Next.js front end with a Whisper speech-to-text pipeline feeding GPT-4 extraction into a structured Prisma data model.",
+      "result": "Recordings become summaries, decisions and owner-assigned action items, ready to sync to project tools.",
+      "url": "https://github.com/shenulal/clarity"
+    },
+    {
+      "name": "AIRI",
+      "tag": "AI · Risk",
+      "challenge": "Leaders need a fast, evidence-backed view of risk across large volumes of company data.",
+      "approach": "FastAPI services ingest and index data in Elasticsearch; a RAG layer grounds LLM summaries in retrieved sources.",
+      "result": "Sentiment, risk scoring and executive summaries in a single React dashboard.",
+      "url": "https://github.com/shenulal/AIRI"
+    },
+    {
+      "name": "SmartCity Data Platform",
+      "tag": "Big Data",
+      "challenge": "City-scale IoT sensors produce streaming and batch data that must be analysed together.",
+      "approach": "Kafka ingestion, Spark processing, a Hive warehouse and Airflow orchestration across a layered pipeline.",
+      "result": "One end-to-end path from raw sensor events to warehouse tables and visual dashboards.",
+      "url": "https://github.com/shenulal/SmartCity-Data-Platform"
+    }
+  ],
+  "lab": [
+    {
+      "title": "Agentic Operations Copilot",
+      "desc": "Multi-agent workflows that use MCP tool-servers to automate enterprise back-office processes, with human-in-the-loop approval.",
+      "tags": [
+        "LangGraph",
+        "MCP",
+        "A2A",
+        "Claude Agent SDK"
+      ]
+    },
+    {
+      "title": "Edge AI for Telematics",
+      "desc": "Small language and vision models running on in-vehicle hardware for real-time driver and fleet insights.",
+      "tags": [
+        "On-device SLMs",
+        "Computer vision",
+        "MQTT",
+        "CANBUS"
+      ]
+    },
+    {
+      "title": "Tokenisation & Digital Identity",
+      "desc": "Account-abstraction wallets and Layer-2 smart contracts for asset tokenisation and verifiable credentials.",
+      "tags": [
+        "ERC-4337",
+        "Base / Arbitrum",
+        "Verifiable credentials",
+        "Solidity"
+      ]
+    }
+  ],
+  "stackLayers": {
+    "Next.js 14": 0,
+    "Next.js": 0,
+    "React": 0,
+    "Flutter": 0,
+    "Recharts": 0,
+    "Ethers.js": 0,
+    "FastAPI": 2,
+    "Solidity": 2,
+    "Airflow": 2,
+    "Kafka": 3,
+    "OpenAI Whisper": 4,
+    "GPT-4": 4,
+    "Prisma": 4,
+    "Elasticsearch": 4,
+    "RAG": 4,
+    "Milvus": 4,
+    "Spark": 4,
+    "Hive": 4,
+    "IPFS": 4,
+    "Hardhat": 5
+  }
+}

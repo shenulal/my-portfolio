@@ -1,0 +1,176 @@
+/* Depth: extruded headings, pointer tilt, callouts on the model, the technology ring, section emblems */
+
+/* Extruded lettering. Offsets are in em so the depth scales with the type size. */
+.depth-text {
+  --d: 0.011em;
+  text-shadow:
+    calc(var(--d) * 1) calc(var(--d) * 1) 0 #3aa2d4,
+    calc(var(--d) * 2) calc(var(--d) * 2) 0 #318fbe,
+    calc(var(--d) * 3) calc(var(--d) * 3) 0 #287ca7,
+    calc(var(--d) * 4) calc(var(--d) * 4) 0 #206a91,
+    calc(var(--d) * 5) calc(var(--d) * 5) 0 #18587a,
+    calc(var(--d) * 6) calc(var(--d) * 6) 0 #124663,
+    calc(var(--d) * 7) calc(var(--d) * 7) 0 #0d354d,
+    calc(var(--d) * 8) calc(var(--d) * 8) 0 #092638,
+    calc(var(--d) * 14) calc(var(--d) * 20) 0.3em rgb(0 0 0 / 0.55);
+}
+[dir="rtl"] .depth-text {
+  text-shadow:
+    calc(var(--d) * -1) calc(var(--d) * 1) 0 #3aa2d4,
+    calc(var(--d) * -2) calc(var(--d) * 2) 0 #318fbe,
+    calc(var(--d) * -3) calc(var(--d) * 3) 0 #287ca7,
+    calc(var(--d) * -4) calc(var(--d) * 4) 0 #206a91,
+    calc(var(--d) * -5) calc(var(--d) * 5) 0 #18587a,
+    calc(var(--d) * -6) calc(var(--d) * 6) 0 #124663,
+    calc(var(--d) * -7) calc(var(--d) * 7) 0 #0d354d,
+    calc(var(--d) * -8) calc(var(--d) * 8) 0 #092638,
+    calc(var(--d) * -14) calc(var(--d) * 20) 0.3em rgb(0 0 0 / 0.55);
+}
+.section__rail .depth-text, .title-block .depth-text { --d: 0.014em; }
+.arch-step__index.depth-text { --d: 0.009em; }
+
+/* Pointer tilt: js/tilt.js writes --tilt-x / --tilt-y while the pointer is over the zone */
+[data-tilt] {
+  transform: perspective(64rem) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg));
+  transition: transform 500ms var(--ease-out-expo);
+}
+[data-tilt].is-tilting { transition-duration: 120ms; }
+.hero__name[data-tilt] { transform-origin: 30% 50%; }
+[dir="rtl"] .hero__name[data-tilt] { transform-origin: 70% 50%; }
+
+/* Callouts pinned to the model */
+.stage__labels { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
+.stage:not(.is-live) .stage__labels { display: none; }
+.pin {
+  position: absolute; left: 0; top: 0; opacity: 0; white-space: nowrap;
+  font-size: 0.75rem; line-height: 1.2; font-weight: 500;
+  transition: opacity var(--duration-normal);
+}
+.pin.is-shown { opacity: 1; }
+.pin--layer {
+  --layer: var(--signal);
+  margin-top: -0.75em; padding: 0.2rem 0.5rem 0.2rem 1.6rem; border-radius: 4px;
+  color: var(--layer); background: rgb(7 16 32 / 0.7);
+}
+.pin--layer::before { content: ""; position: absolute; left: 0.2rem; top: 50%; width: 1.1rem; height: 1px; background: currentColor; }
+.pin--layer[data-layer="0"] { --layer: var(--layer-experience); }
+.pin--layer[data-layer="1"] { --layer: var(--layer-edge); }
+.pin--layer[data-layer="2"] { --layer: var(--layer-services); }
+.pin--layer[data-layer="3"] { --layer: var(--layer-events); }
+.pin--layer[data-layer="4"] { --layer: var(--layer-data); }
+.pin--layer[data-layer="5"] { --layer: var(--layer-platform); }
+.pin--item, .pin--security {
+  margin: -2.5em 0 0 0.5em; padding: 0.28rem 0.55rem; border-radius: 5px;
+  color: var(--paper); background: rgb(7 16 32 / 0.88); border: 1px solid var(--line-strong);
+}
+.pin--item::before, .pin--security::before {
+  /* marks the exact part on the model */
+  content: ""; position: absolute; left: -0.5em; top: 2.5em; width: 0.5rem; height: 0.5rem; margin: -0.25rem;
+  border-radius: 50%; background: var(--signal); box-shadow: 0 0 0 3px rgb(92 210 255 / 0.25);
+}
+.pin--item::after, .pin--security::after {
+  content: ""; position: absolute; left: -0.5em; top: 100%; width: 1px; height: calc(2.5em - 100% - 0.3rem + 1.2em); background: var(--line-strong);
+}
+.pin.is-flipped::before, .pin.is-flipped::after { left: auto; right: -0.5em; }
+.pin--security { border-color: var(--brass); color: var(--brass); }
+.pin--security::before { background: var(--brass); box-shadow: 0 0 0 3px rgb(232 176 74 / 0.25); }
+
+/* One architecture layer per section, drawn live */
+.stage--emblem { display: none; aspect-ratio: 4 / 3; max-width: 17rem; margin-block-start: 1.75rem; }
+.has-scene .stage--emblem { display: block; }
+.stage--emblem::before { inset: 20%; filter: blur(22px); }
+.contact__lead .stage--emblem { margin-block: 0 1.5rem; margin-inline-start: -1rem; }
+
+/* Technology ring. Without the script (or with reduced motion) it is a plain wrapped list. */
+/* 18 tiles at 20deg each: the radius that seats them edge to edge is about 3.15 tile widths */
+.tech-ring { --tile: clamp(8rem, 14vw, 12.5rem); --radius: calc(var(--tile) * 3.15); position: relative; }
+.tech-ring__track { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.tech-tile {
+  --group: var(--signal);
+  display: grid; gap: 0.15rem; justify-items: start; align-content: start; width: var(--tile); min-height: calc(var(--tile) * 0.92); padding: 0.9rem 1rem 1rem;
+  background: linear-gradient(160deg, var(--ink-raised), var(--ink-sunken));
+  border: 1px solid var(--line-strong); border-block-end: 3px solid var(--group); border-radius: 12px;
+  box-shadow: 0 18px 40px rgb(0 0 0 / 0.45);
+  transition: transform var(--duration-normal) var(--ease-out-expo), border-color var(--duration-fast);
+}
+.tech-tile img { width: clamp(2.5rem, 4vw, 3.5rem); height: auto; aspect-ratio: 1; padding: 0.4rem; margin-block-end: 0.6rem; border-radius: 10px; background: var(--paper); }
+.tech-tile__name { font: 600 clamp(1rem, 1.5vw, 1.375rem)/1.2 var(--font-display); font-stretch: 90%; }
+.tech-tile__group { font-size: 0.75rem; color: var(--group); }
+.tech-tile--languages { --group: var(--layer-experience); }
+.tech-tile--frontend { --group: var(--signal); }
+.tech-tile--apis { --group: var(--layer-events); }
+.tech-tile--cloud { --group: var(--layer-platform); }
+.tech-tile--data { --group: var(--layer-data); }
+.tech-tile--web3 { --group: var(--brass); }
+
+.tech-ring.is-3d {
+  direction: ltr; height: calc(var(--tile) * 1.1 + 5.5rem); perspective: 90rem; overflow: clip;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent);
+}
+.tech-ring.is-3d .tech-ring__track {
+  display: block; position: absolute; inset: 0; transform-style: preserve-3d;
+  animation: ring-spin 80s linear infinite;
+}
+.tech-ring.is-3d:hover .tech-ring__track, .tech-ring.is-paused .tech-ring__track { animation-play-state: paused; }
+.tech-ring__pause { margin-block-start: 0.5rem; }
+.tech-ring__pause[aria-pressed="true"] { border-color: var(--signal); color: var(--signal); }
+.tech-ring.is-3d li {
+  position: absolute; left: 50%; top: 50%; width: var(--tile);
+  margin-inline-start: calc(var(--tile) / -2);
+  backface-visibility: hidden;
+  transform: translateY(-50%) rotateY(calc(var(--i) * 20deg)) translateZ(var(--radius));
+}
+.tech-ring.is-3d li:hover .tech-tile { transform: scale(1.1); border-color: var(--group); }
+@keyframes ring-spin {
+  from { transform: translateZ(calc(var(--radius) * -1)) rotateX(-6deg) rotateY(0deg); }
+  to { transform: translateZ(calc(var(--radius) * -1)) rotateX(-6deg) rotateY(-360deg); }
+}
+@media (max-width: 40em) {
+  .tech-tile { padding: 0.75rem 0.8rem 0.85rem; }
+  .tech-tile__name { font-size: 0.9375rem; }
+}
+
+/* Sectors as slabs standing in a shallow arc; each straightens when pointed at */
+.sector-deck { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: 1.1rem 0.9rem; perspective: 60rem; }
+.sector-tile {
+  display: flex; align-items: end; min-height: 5.5rem; padding: 0.8rem 0.9rem;
+  font: 600 var(--text-sm)/1.25 var(--font-display); font-stretch: 88%; color: var(--paper);
+  background: linear-gradient(150deg, var(--ink-raised), var(--ink-sunken));
+  border: 1px solid var(--line-strong); border-radius: 10px;
+  /* the stepped shadows are the slab's thickness */
+  box-shadow: 1px 1px 0 #1d4a66, 2px 2px 0 #1a425c, 3px 3px 0 #173a52, 4px 4px 0 #143248, 5px 5px 0 #112a3e, 14px 18px 26px rgb(0 0 0 / 0.5);
+  transform: rotateX(16deg) rotateY(-18deg);
+  transition: transform var(--duration-normal) var(--ease-out-expo), border-color var(--duration-fast);
+}
+.sector-deck li:nth-child(even) .sector-tile { transform: rotateX(16deg) rotateY(-18deg) translateZ(1.25rem); }
+.sector-deck li:hover .sector-tile { transform: translateZ(2.5rem); border-color: var(--signal); }
+
+/* Which architecture layers a project used */
+.layers-used { display: flex; align-items: center; gap: 1.1rem; margin-block-start: 0.9rem; }
+.mini-stack { display: grid; gap: 0; inline-size: 3.5rem; flex: none; padding-block: 0.6rem 0.2rem; }
+.mini-stack__plate {
+  --layer: var(--line-strong);
+  block-size: 1.5rem; margin-block-start: -0.95rem; border-radius: 4px;
+  background: var(--ink-raised); border: 1px solid var(--line-strong);
+  transform: rotateX(62deg) rotateZ(-38deg);
+}
+.mini-stack__plate.is-lit { background: var(--layer); border-color: var(--layer); box-shadow: 0 0 14px var(--layer); }
+.layers-used__names { display: flex; flex-wrap: wrap; gap: 0.2rem 0.9rem; font-size: var(--text-xs); }
+.layers-used__names li { --layer: var(--signal); color: var(--layer); }
+.mini-stack__plate[data-layer="0"], .layers-used__names [data-layer="0"] { --layer: var(--layer-experience); }
+.mini-stack__plate[data-layer="1"], .layers-used__names [data-layer="1"] { --layer: var(--layer-edge); }
+.mini-stack__plate[data-layer="2"], .layers-used__names [data-layer="2"] { --layer: var(--layer-services); }
+.mini-stack__plate[data-layer="3"], .layers-used__names [data-layer="3"] { --layer: var(--layer-events); }
+.mini-stack__plate[data-layer="4"], .layers-used__names [data-layer="4"] { --layer: var(--layer-data); }
+.mini-stack__plate[data-layer="5"], .layers-used__names [data-layer="5"] { --layer: var(--layer-platform); }
+.mini-stack__plate:not(.is-lit) { --layer: var(--line-strong); }
+
+@media (prefers-reduced-motion: reduce) {
+  [data-tilt], .sector-tile, .tech-tile { transition: none; }
+}
+
+/* Arabic page: the profile content is English. Give each English run its own left-to-right
+   direction so punctuation stays at the end, while keeping the page's right-hand alignment. */
+[dir="rtl"] :lang(en):is(p, li, h3, h4, dt, dd, span, summary, a) { unicode-bidi: plaintext; }
+[dir="rtl"] :lang(en):is(p, li, h3, h4, dt, dd, summary) { text-align: right; }
