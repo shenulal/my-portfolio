@@ -674,7 +674,8 @@ body { background: var(--ink-sunken); }
 
 @media (max-width: 40em) {
   /* no room beside the portrait: the chips become a row beneath it */
-  .hero__scene { min-height: 0; padding-block-start: calc(var(--nav-height) + 5.5rem); }
+  /* room for the name above the portrait: its two lines scale with the screen, so the space does too */
+  .hero__scene { min-height: 0; padding-block-start: calc(var(--nav-height) + 2rem + max(2.6rem, min(14.5vw, 25svh)) + max(1.05rem, min(5.93vw, 10.2svh))); }
   .hero__scene::after { display: none; }
   .hero__name { inset-block-start: calc(var(--nav-height) + 1.25rem); }
   .hero__portrait { height: auto; width: min(62vw, 17rem); }
