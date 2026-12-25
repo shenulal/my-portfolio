@@ -42,13 +42,17 @@ const initTechRing = () => {
   [...ring.querySelectorAll('li')].forEach((tile, index) => tile.style.setProperty('--i', String(index)));
   ring.classList.add('is-3d');
 
-  // Motion that runs on its own needs a way to stop it from the keyboard or a touch screen.
-  const pause = document.querySelector('[data-ring-pause]');
-  if (!pause) return;
-  pause.hidden = false;
-  pause.addEventListener('click', () => {
-    const isPaused = ring.classList.toggle('is-paused');
-    pause.setAttribute('aria-pressed', String(isPaused));
+  // Motion that runs on its own must be stoppable without a mouse: the ring takes keyboard focus (which pauses it,
+  // as hovering does) and a tap, click, Space or Enter stops or restarts it.
+  ring.tabIndex = 0;
+  ring.setAttribute('role', 'group');
+  ring.setAttribute('aria-labelledby', 'stack-heading');
+  const togglePause = () => ring.classList.toggle('is-paused');
+  ring.addEventListener('click', togglePause);
+  ring.addEventListener('keydown', (event) => {
+    if (event.key !== ' ' && event.key !== 'Enter') return;
+    event.preventDefault();
+    togglePause();
   });
 };
 

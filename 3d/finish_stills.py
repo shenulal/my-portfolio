@@ -12,7 +12,7 @@ BLOOM_THRESHOLD = 205
 BLOOM_RADII = (6, 22)
 BLOOM_STRENGTH = 0.55
 CARD_SIZE = (1200, 630)
-CARD_INK = (7, 16, 32)
+CARD_INK = (12, 18, 48)
 CARD_PAPER = (233, 239, 247)
 CARD_SIGNAL = (92, 210, 255)
 CARD_NAME = ("Shenulal", "Prasanna", "Bhaskaran")
@@ -44,9 +44,9 @@ def save_webp(image: Image.Image, path: Path, width: int, quality: int = 82) -> 
     print(f"{path.name}: {path.stat().st_size / 1024:.0f} kB")
 
 
-def display_font(font_path: Path, size: int, weight: int, width: int) -> ImageFont.FreeTypeFont:
+def display_font(font_path: Path, size: int, weight: int) -> ImageFont.FreeTypeFont:
     font = ImageFont.truetype(str(font_path), size)
-    font.set_variation_by_axes([weight, width])
+    font.set_variation_by_axes([weight])
     return font
 
 
@@ -57,13 +57,13 @@ def social_card(model: Image.Image, font_path: Path) -> Image.Image:
     still = model.resize((size, size), Image.LANCZOS)
     card.paste(still, (CARD_SIZE[0] - size + 120, (CARD_SIZE[1] - size) // 2 + 10), still)
     draw = ImageDraw.Draw(card)
-    name_font = display_font(font_path, 112, 800, 68)
-    y = 96
+    name_font = display_font(font_path, 88, 800)
+    y = 104
     for line in CARD_NAME:
         draw.text((72, y), line, font=name_font, fill=CARD_PAPER)
-        y += 100
-    draw.text((74, y + 34), CARD_ROLE, font=display_font(font_path, 31, 500, 108), fill=CARD_SIGNAL)
-    draw.text((74, y + 82), CARD_PLACE, font=display_font(font_path, 26, 400, 100), fill=(163, 179, 202))
+        y += 98
+    draw.text((74, y + 34), CARD_ROLE, font=display_font(font_path, 27, 500), fill=CARD_SIGNAL)
+    draw.text((74, y + 82), CARD_PLACE, font=display_font(font_path, 24, 400), fill=(185, 191, 220))
     return card
 
 
@@ -76,7 +76,7 @@ def main(raw_dir: str, assets_dir: str) -> None:
         finished[name] = bloom(Image.open(raw / f"{name}.png"))
         for width in widths:
             save_webp(finished[name], out / f"stack-{name}-{width}.webp", width)
-    card = social_card(finished["hero"], assets / "fonts" / "archivo-latin-var.woff2")
+    card = social_card(finished["hero"], assets / "fonts" / "sora-latin-var.woff2")
     card.save(out / "social-card.jpg", "JPEG", quality=88, optimize=True, progressive=True)
     print(f"social-card.jpg: {(out / 'social-card.jpg').stat().st_size / 1024:.0f} kB")
 

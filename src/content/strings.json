@@ -43,9 +43,7 @@
     "reply": "I personally read and reply to every message.",
     "waFloat": "Chat on WhatsApp",
     "skip": "Skip to content",
-    "dragHint": "Drag or use the arrow keys to rotate",
     "formError": "Add your name, a valid email address and a message, then send again.",
-    "ringPause": "Pause rotation",
     "scrollCue": "SCROLL"
   },
   "ar": {
@@ -92,9 +90,7 @@
     "reply": "أقرأ كل رسالة وأردّ عليها شخصياً.",
     "waFloat": "تواصل عبر واتساب",
     "skip": "تخطَّ إلى المحتوى",
-    "dragHint": "اسحب أو استخدم مفتاحي الأسهم للتدوير",
     "formError": "يرجى إدخال الاسم وبريد إلكتروني صحيح والرسالة ثم أعد الإرسال.",
-    "ringPause": "إيقاف الدوران",
     "scrollCue": "مرّر للأسفل"
   }
 }

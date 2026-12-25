@@ -31,8 +31,8 @@ export const hero = (strings, site) => `
     <div class="hero__scene">
       <div class="hero__floor" aria-hidden="true"></div>
       <h1 class="hero__name" id="hero-name" lang="en"><span>Shenulal</span> <span>Prasanna Bhaskaran</span></h1>
-      <img class="hero__portrait" src="assets/img/portrait-hero-640.webp" srcset="assets/img/portrait-hero-400.webp 400w, assets/img/portrait-hero-640.webp 640w"
-        sizes="(min-width: 40.01em) 23rem, 62vw" width="640" height="1053" alt="Portrait of Shenulal Prasanna Bhaskaran" loading="eager" fetchpriority="high" decoding="async">
+      <img class="hero__portrait" src="assets/img/portrait-hero-800.webp" srcset="assets/img/portrait-hero-480.webp 480w, assets/img/portrait-hero-800.webp 800w"
+        sizes="(min-width: 40.01em) 29rem, 72vw" width="800" height="1019" alt="Portrait of Shenulal Prasanna Bhaskaran" loading="eager" fetchpriority="high" decoding="async">
       <ul class="hero__chips" lang="en" aria-label="Focus areas">
 ${list(site.heroChips, (chip, i) => `        <li>${icon(CHIP_ICONS[i % CHIP_ICONS.length], 16)}${esc(chip)}</li>`)}
       </ul>
@@ -66,7 +66,6 @@ export const stack = (strings) => `
 ${techTiles()}
     </ul>
   </div>
-  <button class="button button--ghost button--small tech-ring__pause" type="button" data-ring-pause aria-pressed="false" hidden>${tr(strings, 'ringPause')}</button>
 </section>`;
 
 export const about = (strings, site) => `
@@ -82,7 +81,6 @@ export const about = (strings, site) => `
           sizes: '(min-width: 1000px) 44vw, 92vw',
           label: 'Interactive 3D model of a six-layer enterprise reference architecture, wrapped by a security ring',
         })}
-        <p class="hero__hint" data-stage-hint hidden>${icon('rotate', 16)}${tr(strings, 'dragHint')}</p>
       </div>
       <p class="about__summary glass" lang="en">${esc(site.summary)}</p>
     </div>

@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { clamp01, pinProgress, PIN_QUERY } from '../src/js/scroll.js';
-import { activeIndex, offsetForCard } from '../src/js/flow.js';
+import { activeIndex, offsetForCard, pinTopFor, tallest } from '../src/js/flow.js';
 import { nextTabIndex } from '../src/js/tabs.js';
 import { createRandom, needsRedraw, starCount } from '../src/js/stars.js';
 import { flow } from '../scripts/templates/flow.mjs';
@@ -27,6 +27,43 @@ test('pinProgress stays inside 0 to 1 before and after the section', () => {
 test('pinProgress is 0 for a section no taller than the screen', () => {
   assert.equal(pinProgress(-200, 800, 1000), 0);
   assert.equal(pinProgress(-200, 1000, 1000), 0);
+});
+
+test('pinProgress follows a short pin that sticks part-way down the screen', () => {
+  // a 400px pin that sticks 250px down, inside a 1600px section: 1200px of travel
+  assert.equal(pinProgress(250, 1600, 400, 250), 0);
+  assert.equal(pinProgress(-350, 1600, 400, 250), 0.5);
+  assert.equal(pinProgress(-950, 1600, 400, 250), 1);
+  assert.equal(pinProgress(600, 1600, 400, 250), 0);
+});
+
+test('pinTopFor centres the pin but keeps it below the navigation bar', () => {
+  assert.equal(pinTopFor(900, 500, 76), 200);
+  assert.equal(pinTopFor(901, 500, 76), 201); // rounds to a whole pixel
+  assert.equal(pinTopFor(650, 560, 76), 76);
+  assert.equal(pinTopFor(650, 800, 76), 76);
+});
+
+test('pinProgress is 0 when a short pin fills its whole section', () => {
+  assert.equal(pinProgress(-100, 400, 400, 200), 0);
+  assert.equal(pinProgress(-100, 300, 400, 200), 0);
+});
+
+test('offsetForCard for a single card is where the pin starts to stick', () => {
+  assert.equal(offsetForCard(0, 1, 5000, 1900, 420, 240), 4760);
+});
+
+test('tallest is the height of the tallest card, and 0 with no cards', () => {
+  assert.equal(tallest([260, 305, 280]), 305);
+  assert.equal(tallest([]), 0);
+});
+
+test('offsetForCard and pinProgress agree for a short pin', () => {
+  const [top, height, pinHeight, pinTop, count] = [5000, 1900, 420, 240, 6];
+  for (let index = 0; index < count; index += 1) {
+    const offset = offsetForCard(index, count, top, height, pinHeight, pinTop);
+    assert.ok(Math.abs(activeIndex(pinProgress(top - offset, height, pinHeight, pinTop), count) - index) < 1e-9);
+  }
 });
 
 test('activeIndex maps scroll progress onto the cards', () => {

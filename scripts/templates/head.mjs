@@ -38,7 +38,7 @@ export const head = () => `<!doctype html>
 <title>${esc(SITE.title)}</title>
 <meta name="description" content="${esc(SITE.description)}">
 <link rel="canonical" href="${SITE.url}">
-<meta name="theme-color" content="#071020">
+<meta name="theme-color" content="#0c1230">
 <meta name="color-scheme" content="dark">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="${SITE.url}">
@@ -49,9 +49,9 @@ export const head = () => `<!doctype html>
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/archivo-latin-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="assets/img/portrait-hero-640.webp" imagesrcset="assets/img/portrait-hero-400.webp 400w, assets/img/portrait-hero-640.webp 640w" imagesizes="(min-width: 40.01em) 23rem, 62vw" fetchpriority="high">
+<link rel="preload" href="assets/fonts/sora-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/manrope-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/img/portrait-hero-800.webp" imagesrcset="assets/img/portrait-hero-480.webp 480w, assets/img/portrait-hero-800.webp 800w" imagesizes="(min-width: 40.01em) 29rem, 72vw" fetchpriority="high">
 <link rel="stylesheet" href="site.css">
 <script type="module" src="js/app.js"></script>
 <script type="application/ld+json">${personSchema()}</script>

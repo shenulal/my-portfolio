@@ -24,7 +24,6 @@ const ICON_PATHS = {
   linkedin: 'M5 9v10M5 5.5v.01M10 19v-6a3 3 0 0 1 6 0v6M10 19V9',
   chat: 'M4 5h16v11H9l-5 4z',
   menu: 'M4 7h16M4 12h16M4 17h16',
-  rotate: 'M4 12a8 8 0 0 1 14-5.3L20 9M20 4v5h-5M20 12a8 8 0 0 1-14 5.3L4 15M4 20v-5h5',
 };
 
 export const icon = (name, size = 18) => {

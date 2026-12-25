@@ -182,10 +182,6 @@ export const mountScene = async ({ modelUrl }) => {
   });
 
   const heroStage = stages.find((stageEl) => stageEl.dataset.stage === 'hero');
-  if (heroStage) {
-    bindRotation(heroStage, rig);
-    const hint = document.querySelector('[data-stage-hint]');
-    if (hint) hint.hidden = false;
-  }
+  if (heroStage) bindRotation(heroStage, rig);
   if (archSection) bindArchitectureSteps(archSection, rig);
 };

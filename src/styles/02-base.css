@@ -74,7 +74,7 @@ a:hover { color: var(--signal); text-decoration-color: currentColor; }
 /* Label / value tables used for competencies and skills */
 .ledger { display: grid; }
 .ledger > div { padding-block: 1.1rem; border-block-start: 1px solid var(--line); }
-.ledger dt { font: 600 1.0625rem/1.3 var(--font-display); font-stretch: 92%; }
+.ledger dt { font: 600 1.0625rem/1.3 var(--font-display); }
 .ledger dd { color: var(--paper-dim); font-size: var(--text-sm); }
 .ledger--two { grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); column-gap: 3rem; }
 .ledger--two dt { margin-block-end: 0.3rem; }

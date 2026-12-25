@@ -4,10 +4,13 @@ export const PIN_QUERY = '(min-width: 62.5em) and (min-height: 38em) and (prefer
 
 export const clamp01 = (value) => Math.min(1, Math.max(0, value));
 
-/** How far the viewport has travelled through a pinned section: 0 when its top reaches the top of the screen, 1 when its bottom reaches the bottom. */
-export const pinProgress = (rectTop, sectionHeight, viewportHeight) => {
-  const travel = sectionHeight - viewportHeight;
-  return travel <= 0 ? 0 : clamp01(-rectTop / travel);
+/**
+ * How far the page has travelled through a pinned section: 0 when the pin starts to stick, 1 when it lets go.
+ * The pin is `pinHeight` tall and sticks `pinTop` below the top of the screen; a full-screen pin is (viewport height, 0).
+ */
+export const pinProgress = (rectTop, sectionHeight, pinHeight, pinTop = 0) => {
+  const travel = sectionHeight - pinHeight;
+  return travel <= 0 ? 0 : clamp01((pinTop - rectTop) / travel);
 };
 
 const listeners = new Set();
@@ -21,6 +24,9 @@ const run = () => {
 const schedule = () => {
   if (!frame) frame = requestAnimationFrame(run);
 };
+
+/** Asks for the scroll listeners to run on the next frame, after a layout change they depend on. */
+export const requestScrollFrame = schedule;
 
 let pinQuery = null;
 

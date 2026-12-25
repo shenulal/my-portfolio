@@ -4,19 +4,20 @@
 
 .stars { position: fixed; inset: 0; z-index: -1; width: 100%; height: 100%; pointer-events: none; }
 body::before {
-  /* two soft nebula lights so the black is never flat */
+  /* violet and cyan light over midnight indigo: the same light that falls on the model */
   content: ""; position: fixed; inset: 0; z-index: -2; pointer-events: none;
   background:
-    radial-gradient(60rem 40rem at 82% -8%, rgb(124 92 255 / 0.2), transparent 70%),
-    radial-gradient(50rem 36rem at 4% 108%, rgb(92 210 255 / 0.12), transparent 70%),
-    var(--ink-sunken);
+    radial-gradient(64rem 44rem at 84% -10%, rgb(132 104 255 / 0.34), transparent 70%),
+    radial-gradient(56rem 40rem at 2% 104%, rgb(92 210 255 / 0.2), transparent 70%),
+    radial-gradient(70rem 50rem at 50% 46%, rgb(60 78 190 / 0.2), transparent 72%),
+    linear-gradient(180deg, #131b45, var(--ink-sunken));
 }
 body { background: var(--ink-sunken); }
 
 .glass {
-  background: linear-gradient(160deg, rgb(124 92 255 / 0.12), rgb(13 12 32 / 0.78) 46%);
+  background: linear-gradient(160deg, rgb(140 118 255 / 0.2), rgb(26 34 84 / 0.72) 46%);
   border: 1px solid var(--line-strong); border-radius: var(--radius-slab);
-  box-shadow: 0 24px 60px rgb(0 0 0 / 0.45), inset 0 1px 0 rgb(255 255 255 / 0.07);
+  box-shadow: 0 20px 50px rgb(4 8 36 / 0.38), inset 0 1px 0 rgb(255 255 255 / 0.1);
 }
 
 .button {
@@ -35,12 +36,12 @@ body { background: var(--ink-sunken); }
   /* a scrim instead of a bar: the pill floats, but page text never runs under the brand or the buttons */
   .site-nav.is-scrolled {
     border-color: transparent; -webkit-backdrop-filter: none; backdrop-filter: none;
-    background: linear-gradient(rgb(3 3 9 / 0.94), rgb(3 3 9 / 0.78) 62%, transparent);
+    background: linear-gradient(rgb(12 18 48 / 0.95), rgb(12 18 48 / 0.8) 62%, transparent);
   }
   .site-nav__menu { flex: 1; justify-content: space-between; }
   .site-nav__menu ul {
     margin-inline: auto; gap: 0.15rem; padding: 0.3rem;
-    background: rgb(10 10 26 / 0.78); border: 1px solid var(--line); border-radius: 999px;
+    background: rgb(28 37 88 / 0.78); border: 1px solid var(--line-strong); border-radius: 999px;
     -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
   }
   .site-nav__menu ul a { display: block; padding: 0.42rem clamp(0.55rem, 1vw, 0.9rem); white-space: nowrap; border-radius: 999px; transition: background-color var(--duration-fast), color var(--duration-fast); }
@@ -50,7 +51,7 @@ body { background: var(--ink-sunken); }
 
 /* Section headings sit centred above their content */
 .section__rail { display: grid; justify-items: center; text-align: center; gap: 0.6rem; }
-.section__rail h2 { font-size: var(--text-2xl); font-stretch: 84%; font-weight: 700; letter-spacing: -0.015em; }
+.section__rail h2 { font-size: var(--text-2xl); font-weight: 700; letter-spacing: -0.015em; }
 .section__rail p { margin-block-start: 0; }
 .section__rail .stage--emblem { order: -1; margin-block: 0; max-width: 12rem; }
 
@@ -71,15 +72,15 @@ body { background: var(--ink-sunken); }
 .hero__name {
   position: absolute; inset-block-start: 11.5%; inset-inline: 0; z-index: 1; margin: 0;
   display: grid; justify-items: center; text-align: center; text-transform: uppercase;
-  font-weight: 900; line-height: 0.86; letter-spacing: -0.01em;
+  font-weight: 800; line-height: 0.86; letter-spacing: -0.01em;
   color: transparent; -webkit-background-clip: text; background-clip: text;
   background-image: linear-gradient(180deg, #fff 8%, #d6d1ff 50%, #8f7df0);
 }
 /* the two lines are sized to the same measure: about 88% of the viewport */
-.hero__name span:first-child { font-size: clamp(2.6rem, min(14.5vw, 25svh), 17.5rem); font-stretch: 100%; }
-.hero__name span:last-child { font-size: clamp(1.05rem, min(5.93vw, 10.2svh), 7.15rem); font-stretch: 112%; font-weight: 800; letter-spacing: 0.02em; margin-block-start: 0.12em; }
+.hero__name span:first-child { font-size: clamp(2.6rem, min(14.5vw, 25svh), 17.5rem); }
+.hero__name span:last-child { font-size: clamp(1.05rem, min(5.93vw, 10.2svh), 7.15rem); font-weight: 800; letter-spacing: 0.02em; margin-block-start: 0.12em; }
 .hero__portrait {
-  position: relative; z-index: 2; width: auto; height: min(61svh, 37rem); max-width: 92vw; object-fit: contain; object-position: bottom;
+  position: relative; z-index: 2; width: auto; height: min(58svh, 36rem); max-width: 92vw; object-fit: contain; object-position: bottom;
   filter: drop-shadow(0 0 2.2rem rgb(124 92 255 / 0.55)) drop-shadow(0 0 0.35rem rgb(167 139 250 / 0.7));
 }
 .hero__scene::after {
@@ -99,8 +100,8 @@ body { background: var(--ink-sunken); }
   position: absolute; display: inline-flex; align-items: center; gap: 0.5rem;
   padding: 0.5rem 0.95rem; border-radius: 999px; white-space: nowrap;
   font: 600 var(--text-xs)/1.2 var(--font-body); color: var(--paper);
-  background: rgb(12 11 30 / 0.82); border: 1px solid var(--line-strong);
-  box-shadow: 0 10px 30px rgb(0 0 0 / 0.5);
+  background: rgb(28 37 88 / 0.84); border: 1px solid var(--line-strong);
+  box-shadow: 0 10px 30px rgb(4 8 36 / 0.42);
 }
 .hero__chips .icon { color: var(--signal); }
 .hero__chips li:nth-child(1) { inset-block-start: 55%; inset-inline-start: max(3%, 50% - 27rem); }
@@ -113,11 +114,9 @@ body { background: var(--ink-sunken); }
   border: 1px solid var(--line-strong); border-radius: 999px; font-size: var(--text-xs); color: var(--paper-dim); line-height: 1.35;
 }
 .hero__status::before { content: ""; flex: none; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: #4ade80; box-shadow: 0 0 0.6rem #4ade80; }
-.hero__role { font: 700 var(--text-xl)/1.08 var(--font-display); font-stretch: 88%; letter-spacing: -0.01em; }
+.hero__role { font: 700 var(--text-xl)/1.08 var(--font-display); letter-spacing: -0.01em; }
 .hero__intro { color: var(--paper-dim); max-width: 36rem; }
 .hero__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.85rem 1rem; margin-block-start: 0.5rem; }
-.hero__hint { display: inline-flex; align-items: center; gap: 0.4rem; justify-content: center; font-size: var(--text-xs); color: var(--paper-dim); }
-.hero__hint[hidden] { display: none; }
 
 @media (min-width: 40.01em) and (max-width: 62.49em) {
   /* tall tablet screens: a shorter portrait keeps the head below the name */
@@ -131,7 +130,7 @@ body { background: var(--ink-sunken); }
   .hero__scene { min-height: 0; padding-block-start: calc(var(--nav-height) + 2rem + max(2.6rem, min(14.5vw, 25svh)) + max(1.05rem, min(5.93vw, 10.2svh))); }
   .hero__scene::after { display: none; }
   .hero__name { inset-block-start: calc(var(--nav-height) + 1.25rem); }
-  .hero__portrait { height: auto; width: min(62vw, 17rem); }
+  .hero__portrait { height: auto; width: min(72vw, 19rem); }
   .hero__chips { position: relative; inset: auto; z-index: 4; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; padding: 0 var(--gutter); margin-block-start: -1.25rem; }
   .hero__chips li:nth-child(n) { position: static; animation: none; }
 }
@@ -156,7 +155,7 @@ body { background: var(--ink-sunken); }
 .stat-tiles { display: grid; gap: 1rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .stat-tiles > div { position: relative; overflow: hidden; display: grid; gap: 0.2rem; justify-items: center; text-align: center; padding: 1.4rem 1rem 1.5rem; }
 .stat-tiles > div::after { content: ""; position: absolute; inset: auto 0 0; height: 3px; background: var(--accent-gradient); }
-.stat-tiles dd { font: 800 clamp(1.7rem, 1.2rem + 2vw, 2.9rem)/1 var(--font-display); font-stretch: 80%; font-variant-numeric: tabular-nums; }
+.stat-tiles dd { font: 800 clamp(1.7rem, 1.2rem + 2vw, 2.9rem)/1 var(--font-display); font-variant-numeric: tabular-nums; }
 .stat-tiles dt { font-size: var(--text-xs); color: var(--paper-dim); }
 @media (min-width: 56em) {
   .about { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); }
@@ -164,10 +163,10 @@ body { background: var(--ink-sunken); }
 }
 
 /* Card rows. Plain grid by default; the pinned 3D carousel is switched on further down. */
-.flow__pin { display: grid; gap: clamp(2rem, 4vw, 3.5rem); }
+.flow__pin { display: grid; gap: clamp(1.25rem, 2.5vw, 2rem); }
 .flow__track { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr)); }
 .flow__card { display: grid; gap: 0.75rem; align-content: start; padding: clamp(1.25rem, 2.4vw, 2rem); font-size: var(--text-sm); }
-.flow__card h3 { font-size: var(--text-lg); font-stretch: 86%; font-weight: 700; }
+.flow__card h3 { font-size: var(--text-lg); font-weight: 700; }
 .flow__card > p { color: var(--paper-dim); }
 .flow__card .button { justify-self: start; margin-block-start: 0.4rem; }
 .flow__card .job__place { color: var(--violet-soft); }
@@ -230,11 +229,13 @@ body { background: var(--ink-sunken); }
   }
   .hero__cue::after { content: ""; width: 1px; height: 2rem; background: linear-gradient(var(--signal), transparent); animation: cue 1.8s ease-in-out infinite; transform-origin: top; }
 
-  .flow.is-flow { height: calc(100svh + (var(--n) - 1) * 58svh); }
+  /* The pin is only as tall as its heading, tallest card and dots (flow.js measures --card-h and --pin-top) and sticks
+     mid-screen while the page scrolls the extra length below it, one step per card. */
+  .flow.is-flow::after { content: ""; display: block; height: calc((var(--n) - 1) * 52svh); } /* scroll length: sticky needs it inside the content box, so not padding */
   .is-flow .flow__pin {
-    position: sticky; inset-block-start: 0; height: 100svh; overflow: clip;
-    grid-template-rows: auto minmax(0, 1fr) auto; gap: 1rem;
-    padding-block: calc(var(--nav-height) + 1.25rem) 1.5rem;
+    position: sticky; inset-block-start: var(--pin-top, var(--nav-height)); overflow: clip;
+    grid-template-rows: auto minmax(0, min(calc(var(--card-h, 50svh) + 3rem), calc(100svh - var(--nav-height) - 12.5rem))) auto; gap: 0.75rem;
+    padding-block: 0.25rem 0.5rem;
   }
   .is-flow .flow__track {
     display: block; position: relative; perspective: 90rem;
@@ -243,13 +244,13 @@ body { background: var(--ink-sunken); }
   .is-flow .flow__card {
     position: absolute; inset-block-start: 50%; left: 50%; width: min(44rem, 60vw); max-height: 100%; overflow: hidden auto;
     --d: 0; --ad: 0; z-index: var(--z, 0); pointer-events: none;
-    background: linear-gradient(160deg, #1d1846, #0d0c20 46%); /* opaque, so cards behind do not show through */
+    background: linear-gradient(160deg, #2c2a72, #1a2152 46%); /* opaque, so cards behind do not show through */
     transform: translate(-50%, -50%) translateX(calc(var(--d) * var(--flip) * 84%)) translateZ(calc(var(--ad) * -16rem)) rotateY(calc(var(--d) * var(--flip) * -26deg));
     opacity: calc(1.12 - var(--ad) * 0.62);
   }
   .is-flow .flow__card.is-current {
     pointer-events: auto; border-color: rgb(167 139 250 / 0.7);
-    box-shadow: 0 0 0 1px rgb(124 92 255 / 0.35), 0 30px 80px rgb(60 30 170 / 0.45), inset 0 1px 0 rgb(255 255 255 / 0.1);
+    box-shadow: 0 0 0 1px rgb(124 92 255 / 0.35), 0 26px 70px rgb(70 50 200 / 0.4), inset 0 1px 0 rgb(255 255 255 / 0.1);
   }
   .is-flow .flow__dots { display: flex; justify-content: center; gap: 0.5rem; }
   .flow__dot { width: 2.25rem; height: 1.5rem; padding: 0; border: 0; background: none; cursor: pointer; display: grid; align-items: center; }
@@ -264,13 +265,13 @@ body { background: var(--ink-sunken); }
 /* Supporting rows follow the centred headings */
 .stack-strip { display: grid; justify-items: center; text-align: center; }
 .stack-strip > * { min-width: 0; max-width: 100%; }
-.stack-strip > :not(.stack-strip__heading, .tech-ring__pause) { justify-self: stretch; }
+.stack-strip > :not(.stack-strip__heading) { justify-self: stretch; }
 .sectors h3 { text-align: center; }
 
 /* Short laptop screens: tighter headings so a pinned card still fits whole */
 @media (min-width: 62.5em) and (min-height: 38em) and (max-height: 50em) and (prefers-reduced-motion: no-preference) {
   .is-flow .section__rail h2 { font-size: var(--text-xl); }
-  .is-flow .flow__pin { gap: 0.5rem; padding-block: calc(var(--nav-height) + 0.5rem) 0.75rem; }
+  .is-flow .flow__pin { gap: 0.5rem; grid-template-rows: auto minmax(0, min(calc(var(--card-h, 50svh) + 2rem), calc(100svh - var(--nav-height) - 8.75rem))) auto; }
   .is-flow .flow__card { padding: 1.1rem 1.4rem; gap: 0.5rem; }
   .is-flow .ticks { gap: 0.25rem; }
   .hero.is-scrolly .hero__role { font-size: var(--text-xl); }
