@@ -78,11 +78,6 @@ a:hover { color: var(--signal); text-decoration-color: currentColor; }
 .ledger dd { color: var(--paper-dim); font-size: var(--text-sm); }
 .ledger--two { grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); column-gap: 3rem; }
 .ledger--two dt { margin-block-end: 0.3rem; }
-.ledger--skills > div { display: grid; grid-template-columns: minmax(9rem, 15rem) minmax(0, 1fr); gap: 0.25rem 2rem; }
-
-@media (max-width: 40em) {
-  .ledger--skills > div { grid-template-columns: 1fr; }
-}
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

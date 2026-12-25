@@ -2,31 +2,26 @@ import { esc, icon, list, tr } from './html.mjs';
 import { SITE } from './head.mjs';
 import { emblem } from './intro.mjs';
 import { layerStack } from './layers.mjs';
+import { flow } from './flow.mjs';
 
 export const projects = (strings, site) => `
 <section class="section" id="projects" aria-labelledby="projects-heading" data-tilt-zone>
-  <header class="section__rail">
-    ${tr(strings, 'hProjects', 'h2', 'id="projects-heading" class="depth-text" data-tilt="10"')}
-    ${emblem(0)}
-  </header>
+${flow({
+  head: tr(strings, 'hProjects', 'h2', 'id="projects-heading" class="depth-text" data-tilt="10"'),
+  label: 'Featured projects',
+  cards: site.projects.map((p) => `<p class="project__kind">${esc(p.badge)}</p>
+        <h3><a class="project__link" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.name)}${icon('external', 20)}</a></h3>
+        <p>${esc(p.desc)}</p>
+        <p class="project__stack">${p.stack.map(esc).join(', ')}</p>
+        ${layerStack(p.stack, site)}`),
+})}
   <div class="section__body">
-    <ul class="projects" lang="en">
-${list(site.projects, (p) => `      <li>
-        <a class="project" data-tilt="6" href="${esc(p.url)}" target="_blank" rel="noopener">
-          <span class="project__kind">${esc(p.badge)}</span>
-          <h3>${esc(p.name)}${icon('external', 20)}</h3>
-          <p>${esc(p.desc)}</p>
-          <span class="project__stack">${p.stack.map(esc).join(', ')}</span>
-          ${layerStack(p.stack, site)}
-        </a>
-      </li>`)}
-    </ul>
     <div class="cases" aria-labelledby="cases-heading">
       <header class="cases__header">
         ${tr(strings, 'hCases', 'h3', 'id="cases-heading"')}
         ${tr(strings, 'casesSub', 'p')}
       </header>
-${list(site.cases, (c) => `      <article class="case" lang="en">
+${list(site.cases, (c) => `      <article class="case glass" lang="en">
         <h4><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.name)}</a> <span>${esc(c.tag)}</span></h4>
         <dl>
           <div><dt data-i18n="challenge">${esc(strings.challenge)}</dt><dd>${esc(c.challenge)}</dd></div>
@@ -47,7 +42,7 @@ export const lab = (strings, site) => `
   </header>
   <div class="section__body">
     <div class="pillars pillars--lab" lang="en">
-${list(site.lab, (item) => `      <article class="pillar" data-tilt="7">
+${list(site.lab, (item) => `      <article class="pillar glass" data-tilt="7">
         <p class="pillar__status"><span class="pulse" aria-hidden="true"></span>${tr(strings, 'inRD')}</p>
         <h3>${esc(item.title)}</h3>
         <p>${esc(item.desc)}</p>

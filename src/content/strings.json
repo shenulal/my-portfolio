@@ -45,7 +45,8 @@
     "skip": "Skip to content",
     "dragHint": "Drag or use the arrow keys to rotate",
     "formError": "Add your name, a valid email address and a message, then send again.",
-    "ringPause": "Pause rotation"
+    "ringPause": "Pause rotation",
+    "scrollCue": "SCROLL"
   },
   "ar": {
     "about": "نبذة",
@@ -93,6 +94,7 @@
     "skip": "تخطَّ إلى المحتوى",
     "dragHint": "اسحب أو استخدم مفتاحي الأسهم للتدوير",
     "formError": "يرجى إدخال الاسم وبريد إلكتروني صحيح والرسالة ثم أعد الإرسال.",
-    "ringPause": "إيقاف الدوران"
+    "ringPause": "إيقاف الدوران",
+    "scrollCue": "مرّر للأسفل"
   }
 }

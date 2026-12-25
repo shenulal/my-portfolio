@@ -2,6 +2,10 @@ import { initI18n } from './i18n.js';
 import { initNav } from './nav.js';
 import { initContact } from './contact.js';
 import { initDepth } from './depth.js';
+import { initFlows } from './flow.js';
+import { initHero } from './hero.js';
+import { initStars } from './stars.js';
+import { initTabs } from './tabs.js';
 
 const ANALYTICS_HOSTS = ['vercel.app', 'shenulal.com'];
 const MODEL_URL = 'assets/3d/stack.glb';
@@ -31,8 +35,6 @@ const shouldRunScene = () =>
   supportsWebGL();
 
 const startScene = async () => {
-  // Set before the download so the per-section 3D slots hold their space from the start.
-  document.documentElement.classList.add('has-scene');
   try {
     const { mountScene } = await import('./scene/index.js');
     await mountScene({ modelUrl: MODEL_URL });
@@ -52,8 +54,15 @@ const { getLang } = initI18n();
 initNav();
 initContact(getLang);
 initDepth();
+initStars();
+initHero();
+initFlows();
+initTabs();
 loadAnalytics();
 if (shouldRunScene()) {
+  // Set straight away, not when the scene loads: the per-section 3D slots take their space before the page settles,
+  // so links to a section land in the right place.
+  document.documentElement.classList.add('has-scene');
   if (document.readyState === 'complete') whenIdle(startScene);
   else window.addEventListener('load', () => whenIdle(startScene), { once: true });
 }

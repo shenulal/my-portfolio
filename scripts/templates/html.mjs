@@ -11,6 +11,10 @@ export const tr = (strings, key, tag = 'span', attrs = '') => {
 
 const ICON_PATHS = {
   external: 'M14 5h5v5M19 5l-8 8M11 7H6v11h11v-5',
+  layers: 'M12 4l9 5-9 5-9-5zM3 14l9 5 9-5',
+  spark: 'M12 3v6M12 15v6M3 12h6M15 12h6M6 6l3 3M15 15l3 3M18 6l-3 3M9 15l-3 3',
+  signal: 'M5 19v-4M10 19v-8M15 19V7M20 19V4',
+  cloud: 'M7 18a4 4 0 0 1-.5-8 6 6 0 0 1 11.6 1.5A3.5 3.5 0 0 1 17.5 18z',
   download: 'M12 4v11M7 11l5 5 5-5M5 20h14',
   calendar: 'M4 7h16v13H4zM4 11h16M8 4v4M16 4v4',
   mail: 'M3 6h18v12H3zM3 7l9 6 9-6',

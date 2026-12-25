@@ -38,10 +38,12 @@ const markCurrentSection = (nav) => {
     for (const entry of entries) {
       if (!entry.isIntersecting) continue;
       for (const link of links.values()) link.removeAttribute('aria-current');
-      links.get(entry.target)?.setAttribute('aria-current', 'true');
+      links.get(entry.target)?.setAttribute('aria-current', 'true'); // the hero has no link, so nothing is marked there
     }
   }, { rootMargin: '-45% 0px -50% 0px' });
   for (const section of links.keys()) observer.observe(section);
+  const hero = document.getElementById('top');
+  if (hero) observer.observe(hero);
 };
 
 export const initNav = () => {

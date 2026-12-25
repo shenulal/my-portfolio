@@ -620,5 +620,11 @@
     "Hive": 4,
     "IPFS": 4,
     "Hardhat": 5
-  }
+  },
+  "heroChips": [
+    "Solution Architecture",
+    "AI & Agentic Systems",
+    "IoT & Telematics",
+    "Cloud & Platform"
+  ]
 }

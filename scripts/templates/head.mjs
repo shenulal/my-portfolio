@@ -51,6 +51,7 @@ export const head = () => `<!doctype html>
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/archivo-latin-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/img/portrait-hero-640.webp" imagesrcset="assets/img/portrait-hero-400.webp 400w, assets/img/portrait-hero-640.webp 640w" imagesizes="(min-width: 40.01em) 23rem, 62vw" fetchpriority="high">
 <link rel="stylesheet" href="site.css">
 <script type="module" src="js/app.js"></script>
 <script type="application/ld+json">${personSchema()}</script>

@@ -1,4 +1,4 @@
-/* Design tokens. Palette is taken from the 3D model: cyan light seams, brass security ring. */
+/* Design tokens. Deep-space ink, violet and cyan light; brass is kept for security, matching the model's ring. */
 @font-face {
   font-family: "Archivo";
   src: url("assets/fonts/archivo-latin-var.woff2") format("woff2");
@@ -30,17 +30,20 @@
 }
 
 :root {
-  --ink: #071020;
-  --ink-raised: #0c1a30;
-  --ink-sunken: #040a15;
+  --ink: #05050f;
+  --ink-raised: #0f0e24;
+  --ink-sunken: #030309;
   --paper: #e9eff7;
-  --paper-dim: #a3b3ca;
+  --paper-dim: #a9adc8;
   --signal: #5cd2ff;
+  --violet: #7c5cff;
+  --violet-soft: #a78bfa;
+  --accent-gradient: linear-gradient(100deg, #5cd2ff, #7c5cff 55%, #b06bff);
   --brass: #e8b04a;
   --brass-ink: #1a1304;
   --whatsapp: #25d366;
-  --line: rgb(150 190 235 / 0.16);
-  --line-strong: rgb(150 190 235 / 0.38);
+  --line: rgb(160 150 255 / 0.14);
+  --line-strong: rgb(160 150 255 / 0.34);
 
   /* one colour per architecture layer, matching the model's light seams */
   --layer-experience: #9ae6ff;
@@ -59,15 +62,13 @@
   --text-lg: clamp(1.2rem, 1.1rem + 0.5vw, 1.5rem);
   --text-xl: clamp(1.6rem, 1.3rem + 1.3vw, 2.375rem);
   --text-2xl: clamp(2.4rem, 1.5rem + 4.4vw, 5.25rem);
-  --text-hero: clamp(3.1rem, 1.2rem + 8.2vw, 8rem);
 
   --gutter: clamp(1.25rem, 0.5rem + 3.6vw, 4rem);
   --space-section: clamp(4.5rem, 3rem + 6vw, 9rem);
-  --rail: 15rem;
   --page: 90rem;
   --nav-height: 4.25rem;
 
-  --radius-slab: 16px;
+  --radius-slab: 18px;
   --radius-control: 8px;
 
   --duration-fast: 150ms;

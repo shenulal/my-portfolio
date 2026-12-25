@@ -26,7 +26,7 @@
     calc(var(--d) * -8) calc(var(--d) * 8) 0 #092638,
     calc(var(--d) * -14) calc(var(--d) * 20) 0.3em rgb(0 0 0 / 0.55);
 }
-.section__rail .depth-text, .title-block .depth-text { --d: 0.014em; }
+.section__rail .depth-text { --d: 0.014em; }
 .arch-step__index.depth-text { --d: 0.009em; }
 
 /* Pointer tilt: js/tilt.js writes --tilt-x / --tilt-y while the pointer is over the zone */
@@ -35,8 +35,6 @@
   transition: transform 500ms var(--ease-out-expo);
 }
 [data-tilt].is-tilting { transition-duration: 120ms; }
-.hero__name[data-tilt] { transform-origin: 30% 50%; }
-[dir="rtl"] .hero__name[data-tilt] { transform-origin: 70% 50%; }
 
 /* Callouts pinned to the model */
 .stage__labels { position: absolute; inset: 0; z-index: 2; pointer-events: none; }

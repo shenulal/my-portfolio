@@ -19,6 +19,7 @@
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/archivo-latin-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/img/portrait-hero-640.webp" imagesrcset="assets/img/portrait-hero-400.webp 400w, assets/img/portrait-hero-640.webp 640w" imagesizes="(min-width: 40.01em) 23rem, 62vw" fetchpriority="high">
 <link rel="stylesheet" href="site.css">
 <script type="module" src="js/app.js"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Shenulal Prasanna Bhaskaran","jobTitle":"Chief Technology & Innovation Officer","worksFor":{"@type":"Organization","name":"HelloPixels"},"address":{"@type":"PostalAddress","addressLocality":"Dubai","addressCountry":"AE"},"url":"https://www.shenulal.com/","image":"https://www.shenulal.com/assets/img/portrait-600.webp","sameAs":["https://github.com/shenulal","https://www.linkedin.com/in/shenulal"]}</script>
@@ -52,36 +53,32 @@
 </header>
 <main id="main">
 
-<section class="hero" id="top" aria-labelledby="hero-name" data-tilt-zone>
-  <div class="hero__copy">
-    <p class="hero__status">
-      <img src="assets/img/portrait-160.webp" width="44" height="44" alt="" loading="eager" decoding="async">
-      <span data-i18n="badge">Open to advisory, architecture &amp; AI innovation partnerships</span>
-    </p>
-    <h1 class="hero__name depth-text" id="hero-name" data-tilt="9" lang="en"><span>Shenulal</span> <span>Prasanna</span> <span>Bhaskaran</span></h1>
-    <p data-i18n="title" class="hero__role">Chief Technology &amp; Innovation Officer</p>
-    <p data-i18n="intro" class="hero__intro">I architect and lead enterprise platforms across AI, IoT and cloud — turning ambitious business goals into secure, scalable systems for government and enterprise clients across the UAE &amp; GCC.</p>
-    <div class="hero__actions">
-      <a class="button" href="https://calendly.com/shenulal-hellopixels/" target="_blank" rel="noopener"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16v13H4zM4 11h16M8 4v4M16 4v4"/></svg><span data-i18n="bookCall">Book a 30-min call</span></a>
-      <a class="button button--ghost" href="#projects"><span data-i18n="viewProjects">View projects</span></a>
-      <a class="text-link" href="assets/Shenulal_Prasanna_Bhaskaran_CV.docx" download><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span data-i18n="cv">Download CV</span></a>
+<section class="hero" id="top" aria-labelledby="hero-name" data-hero>
+  <div class="hero__pin">
+    <div class="hero__scene">
+      <div class="hero__floor" aria-hidden="true"></div>
+      <h1 class="hero__name" id="hero-name" lang="en"><span>Shenulal</span> <span>Prasanna Bhaskaran</span></h1>
+      <img class="hero__portrait" src="assets/img/portrait-hero-640.webp" srcset="assets/img/portrait-hero-400.webp 400w, assets/img/portrait-hero-640.webp 640w"
+        sizes="(min-width: 40.01em) 23rem, 62vw" width="640" height="1053" alt="Portrait of Shenulal Prasanna Bhaskaran" loading="eager" fetchpriority="high" decoding="async">
+      <ul class="hero__chips" lang="en" aria-label="Focus areas">
+        <li><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4l9 5-9 5-9-5zM3 14l9 5 9-5"/></svg>Solution Architecture</li>
+        <li><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v6M12 15v6M3 12h6M15 12h6M6 6l3 3M15 15l3 3M18 6l-3 3M9 15l-3 3"/></svg>AI &amp; Agentic Systems</li>
+        <li><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 19v-4M10 19v-8M15 19V7M20 19V4"/></svg>IoT &amp; Telematics</li>
+        <li><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 18a4 4 0 0 1-.5-8 6 6 0 0 1 11.6 1.5A3.5 3.5 0 0 1 17.5 18z"/></svg>Cloud &amp; Platform</li>
+      </ul>
     </div>
+    <div class="hero__pitch" data-hero-pitch>
+      <p data-i18n="badge" class="hero__status">Open to advisory, architecture &amp; AI innovation partnerships</p>
+      <p data-i18n="title" class="hero__role">Chief Technology &amp; Innovation Officer</p>
+      <p data-i18n="intro" class="hero__intro">I architect and lead enterprise platforms across AI, IoT and cloud — turning ambitious business goals into secure, scalable systems for government and enterprise clients across the UAE &amp; GCC.</p>
+      <div class="hero__actions">
+        <a class="button" href="https://calendly.com/shenulal-hellopixels/" target="_blank" rel="noopener"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16v13H4zM4 11h16M8 4v4M16 4v4"/></svg><span data-i18n="bookCall">Book a 30-min call</span></a>
+        <a class="button button--ghost" href="#projects"><span data-i18n="viewProjects">View projects</span></a>
+        <a class="text-link" href="assets/Shenulal_Prasanna_Bhaskaran_CV.docx" download><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span data-i18n="cv">Download CV</span></a>
+      </div>
+    </div>
+    <p data-i18n="scrollCue" class="hero__cue" aria-hidden="true">SCROLL</p>
   </div>
-  <div class="hero__model">
-    
-<div class="stage stage--hero" data-stage="hero" role="img" aria-label="Interactive 3D model of a six-layer enterprise reference architecture, wrapped by a security ring">
-  <img class="stage__poster" src="assets/img/stack-hero-720.webp"
-    srcset="assets/img/stack-hero-720.webp 720w, assets/img/stack-hero-1200.webp 1200w" sizes="(min-width: 1000px) 52vw, 92vw"
-    width="1200" height="1200" alt="" loading="eager" fetchpriority="high" decoding="async">
-</div>
-    <p class="hero__hint" data-stage-hint hidden><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12a8 8 0 0 1 14-5.3L20 9M20 4v5h-5M20 12a8 8 0 0 1-14 5.3L4 15M4 20v-5h5"/></svg><span data-i18n="dragHint">Drag or use the arrow keys to rotate</span></p>
-  </div>
-  <dl class="title-block" lang="en">
-    <div><dt>Years in Technology</dt><dd class="depth-text">20+</dd></div>
-    <div><dt>Open-Source Repos</dt><dd class="depth-text">60+</dd></div>
-    <div><dt>Flagship Platforms</dt><dd class="depth-text">12+</dd></div>
-    <div><dt>Delivery Footprint</dt><dd class="depth-text">UAE · GCC</dd></div>
-  </dl>
 </section>
 
 <section class="stack-strip" aria-labelledby="stack-heading">
@@ -189,10 +186,23 @@
   </header>
   <div class="section__body">
     <div class="about">
-      <img class="about__portrait" data-tilt="8" src="assets/img/portrait-600.webp" srcset="assets/img/portrait-320.webp 320w, assets/img/portrait-600.webp 600w"
-        sizes="(min-width: 800px) 260px, 60vw" width="600" height="600" alt="Portrait of Shenulal Prasanna Bhaskaran" loading="lazy" decoding="async">
-      <p class="about__summary" lang="en">A technology leader and hands-on architect with over two decades turning complex problems into elegant, production-grade systems. My work spans the full spectrum of modern engineering — from cloud-native and microservices architecture to applied AI, agentic systems, IoT and blockchain. I set technical vision and governance, architect multi-tenant platforms end to end, and run a dedicated R&amp;D practice that brings generative and agentic AI into real, shippable products. Equally at home authoring a solution-design document, reviewing architecture for a high-value bid, or writing the code myself, I pair strategic thinking with deep engineering craft — and a relentless curiosity for what emerging technology makes newly possible.</p>
+      <div class="about__model">
+        
+<div class="stage stage--hero" data-stage="hero" role="img" aria-label="Interactive 3D model of a six-layer enterprise reference architecture, wrapped by a security ring">
+  <img class="stage__poster" src="assets/img/stack-hero-720.webp"
+    srcset="assets/img/stack-hero-720.webp 720w, assets/img/stack-hero-1200.webp 1200w" sizes="(min-width: 1000px) 44vw, 92vw"
+    width="1200" height="1200" alt="" loading="lazy" decoding="async">
+</div>
+        <p class="hero__hint" data-stage-hint hidden><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12a8 8 0 0 1 14-5.3L20 9M20 4v5h-5M20 12a8 8 0 0 1-14 5.3L4 15M4 20v-5h5"/></svg><span data-i18n="dragHint">Drag or use the arrow keys to rotate</span></p>
+      </div>
+      <p class="about__summary glass" lang="en">A technology leader and hands-on architect with over two decades turning complex problems into elegant, production-grade systems. My work spans the full spectrum of modern engineering — from cloud-native and microservices architecture to applied AI, agentic systems, IoT and blockchain. I set technical vision and governance, architect multi-tenant platforms end to end, and run a dedicated R&amp;D practice that brings generative and agentic AI into real, shippable products. Equally at home authoring a solution-design document, reviewing architecture for a high-value bid, or writing the code myself, I pair strategic thinking with deep engineering craft — and a relentless curiosity for what emerging technology makes newly possible.</p>
     </div>
+    <dl class="stat-tiles" lang="en">
+      <div class="glass"><dd>20+</dd><dt>Years in Technology</dt></div>
+      <div class="glass"><dd>60+</dd><dt>Open-Source Repos</dt></div>
+      <div class="glass"><dd>12+</dd><dt>Flagship Platforms</dt></div>
+      <div class="glass"><dd>UAE · GCC</dd><dt>Delivery Footprint</dt></div>
+    </dl>
     <dl class="ledger ledger--two" lang="en">
       <div><dt>IT Leadership &amp; Strategy</dt><dd>Aligning technology roadmaps and engineering budgets with business goals across the UAE &amp; GCC.</dd></div>
       <div><dt>Solution Architecture</dt><dd>Multi-tenant, microservices and modular-monolith systems balanced for scale, security and cost.</dd></div>
@@ -205,46 +215,42 @@
 </section>
 
 <section class="section" id="services" aria-labelledby="services-heading" data-tilt-zone>
-  <header class="section__rail">
-    <h2 data-i18n="hServices" id="services-heading" class="depth-text" data-tilt="10">How I Can Help</h2>
-    <p data-i18n="servicesSub">Engagement models for organisations that need senior technology leadership — from a single architecture review to a full AI build.</p>
-    <div class="stage stage--emblem" data-stage="emblem" data-emblem-layer="2" aria-hidden="true"></div>
-  </header>
-  <div class="section__body">
-    <ul class="offers" lang="en">
-      <li class="offer" data-tilt="3">
+  <div class="flow" data-flow>
+    <div class="flow__pin">
+      <header class="section__rail">
+      <h2 data-i18n="hServices" id="services-heading" class="depth-text" data-tilt="10">How I Can Help</h2>
+      <p data-i18n="servicesSub">Engagement models for organisations that need senior technology leadership — from a single architecture review to a full AI build.</p>
+      </header>
+      <ol class="flow__track" aria-label="Engagement models" lang="en">
+        <li class="flow__card glass">
         <h3>Fractional / Interim CTO</h3>
-        <div class="offer__detail">
-          <p>Senior technology leadership on demand — strategy, roadmap, team structure, vendor governance and board-level reporting.</p>
-          <ul><li>Technology strategy &amp; roadmap</li><li>Engineering organisation design</li><li>Vendor &amp; budget governance</li></ul>
-        </div>
+        <p>Senior technology leadership on demand — strategy, roadmap, team structure, vendor governance and board-level reporting.</p>
+        <ul class="ticks"><li>Technology strategy &amp; roadmap</li><li>Engineering organisation design</li><li>Vendor &amp; budget governance</li></ul>
         <button class="button button--ghost button--small" type="button" data-discuss="Fractional / Interim CTO"><span data-i18n="discuss">Discuss this</span></button>
-      </li>
-      <li class="offer" data-tilt="3">
+        </li>
+        <li class="flow__card glass">
         <h3>Architecture Review &amp; Design</h3>
-        <div class="offer__detail">
-          <p>Independent review or green-field design of platforms for scale, security, resilience and cost.</p>
-          <ul><li>Solution &amp; cloud architecture</li><li>Microservices &amp; event-driven design</li><li>Security &amp; compliance alignment</li></ul>
-        </div>
+        <p>Independent review or green-field design of platforms for scale, security, resilience and cost.</p>
+        <ul class="ticks"><li>Solution &amp; cloud architecture</li><li>Microservices &amp; event-driven design</li><li>Security &amp; compliance alignment</li></ul>
         <button class="button button--ghost button--small" type="button" data-discuss="Architecture Review &amp; Design"><span data-i18n="discuss">Discuss this</span></button>
-      </li>
-      <li class="offer" data-tilt="3">
+        </li>
+        <li class="flow__card glass">
         <h3>AI Strategy &amp; Agentic Build</h3>
-        <div class="offer__detail">
-          <p>From use-case discovery to production — GenAI, RAG and multi-agent systems wired into real workflows.</p>
-          <ul><li>AI readiness &amp; use-case roadmap</li><li>RAG &amp; agentic system build</li><li>LLMOps, evaluation &amp; guardrails</li></ul>
-        </div>
+        <p>From use-case discovery to production — GenAI, RAG and multi-agent systems wired into real workflows.</p>
+        <ul class="ticks"><li>AI readiness &amp; use-case roadmap</li><li>RAG &amp; agentic system build</li><li>LLMOps, evaluation &amp; guardrails</li></ul>
         <button class="button button--ghost button--small" type="button" data-discuss="AI Strategy &amp; Agentic Build"><span data-i18n="discuss">Discuss this</span></button>
-      </li>
-      <li class="offer" data-tilt="3">
+        </li>
+        <li class="flow__card glass">
         <h3>Bid &amp; RFP Technical Leadership</h3>
-        <div class="offer__detail">
-          <p>Winning technical responses for government and enterprise tenders — solution, estimate and delivery plan.</p>
-          <ul><li>RFP analysis &amp; solutioning</li><li>Effort estimation &amp; costing</li><li>Proposal &amp; architecture authoring</li></ul>
-        </div>
+        <p>Winning technical responses for government and enterprise tenders — solution, estimate and delivery plan.</p>
+        <ul class="ticks"><li>RFP analysis &amp; solutioning</li><li>Effort estimation &amp; costing</li><li>Proposal &amp; architecture authoring</li></ul>
         <button class="button button--ghost button--small" type="button" data-discuss="Bid &amp; RFP Technical Leadership"><span data-i18n="discuss">Discuss this</span></button>
-      </li>
-    </ul>
+        </li>
+      </ol>
+      <div class="flow__dots" role="group" aria-label="Choose a card" data-flow-dots></div>
+    </div>
+  </div>
+  <div class="section__body">
     <div class="sectors">
       <h3 data-i18n="sectors">Sectors served</h3>
       <ul class="sector-deck" lang="en"><li><span class="sector-tile">Government &amp; Public Sector</span></li><li><span class="sector-tile">Banking &amp; Insurance</span></li><li><span class="sector-tile">Logistics &amp; Fleet</span></li><li><span class="sector-tile">Telematics &amp; Mobility</span></li><li><span class="sector-tile">Culture &amp; Heritage</span></li><li><span class="sector-tile">Sports &amp; Leisure</span></li><li><span class="sector-tile">Marketplaces &amp; Retail</span></li><li><span class="sector-tile">Agri-Tech</span></li></ul>
@@ -253,60 +259,50 @@
 </section>
 
 <section class="section" id="experience" aria-labelledby="experience-heading" data-tilt-zone>
-  <header class="section__rail">
-    <h2 data-i18n="hExperience" id="experience-heading" class="depth-text" data-tilt="10">Experience</h2>
-    <div class="stage stage--emblem" data-stage="emblem" data-emblem-layer="5" aria-hidden="true"></div>
-  </header>
-  <div class="section__body">
-    <div class="timeline" lang="en">
-      <details class="job" name="career" open>
-        <summary>
-          <span class="job__period">Jan 2026 — Present</span>
-          <span class="job__role">Chief Technology &amp; Innovation Officer</span>
-          <span class="job__place">HelloPixels LLC, Dubai, UAE</span>
-        </summary>
-        <ul><li>Define and execute the technology, innovation and digital-transformation strategy across the UAE &amp; GCC.</li><li>Lead the end-to-end engineering, product and delivery organisation — architects, developers, DevOps, QA and design.</li><li>Drive an applied-AI R&amp;D programme: generative &amp; agentic AI, LLM orchestration and AI-accelerated delivery.</li><li>Act as lead Solutions Architect on flagship enterprise web, mobile, AI, IoT and integration platforms.</li><li>Lead pre-sales and bid engineering for government, BFSI and logistics clients across the UAE &amp; KSA.</li><li>Champion compliance with NCA ECC, UAE PDPL and GCC data-residency requirements across deliveries.</li></ul>
-      </details>
-      <details class="job" name="career">
-        <summary>
-          <span class="job__period">Jan 2011 — Dec 2025</span>
-          <span class="job__role">IT Manager</span>
-          <span class="job__place">V Zone International LLC, Dubai, UAE</span>
-        </summary>
-        <ul><li>Spearheaded R&amp;D in IoT &amp; Telematics, delivering products that set new industry benchmarks.</li><li>Planned, deployed and managed scalable IT infrastructure with high availability and minimal downtime.</li><li>Led enterprise ERP, CRM, fleet-management and analytics implementations end-to-end.</li><li>Established cybersecurity protocols, security audits and data-protection compliance.</li><li>Built and mentored high-performing, cross-functional IT teams.</li></ul>
-      </details>
-      <details class="job" name="career">
-        <summary>
-          <span class="job__period">Sep 2009 — Dec 2010</span>
-          <span class="job__role">Senior Software Engineer</span>
-          <span class="job__place">UST Global, Thiruvananthapuram, India</span>
-        </summary>
-        <ul><li>Led design and development of complex .NET solutions with strong architecture and code quality.</li><li>Built and optimised SQL Server databases — T-SQL, ETL, indexing and data models.</li><li>Mentored junior developers and championed agile delivery.</li></ul>
-      </details>
-      <details class="job" name="career">
-        <summary>
-          <span class="job__period">Aug 2008 — Sep 2009</span>
-          <span class="job__role">Software Engineer</span>
-          <span class="job__place">Dimensions Logisoft, Thiruvananthapuram, India</span>
-        </summary>
-        <ul><li>Built ASP.NET / C# web applications and SQL Server data layers.</li><li>Contributed to code reviews, QA and technical documentation.</li></ul>
-      </details>
-      <details class="job" name="career">
-        <summary>
-          <span class="job__period">Dec 2005 — Aug 2008</span>
-          <span class="job__role">Software Engineer</span>
-          <span class="job__place">Raizel Consulting, Thiruvananthapuram, India</span>
-        </summary>
-        <ul><li>Developed ASP.NET web interfaces and SQL Server components.</li><li>Integrated client and server functionality; debugging and support.</li></ul>
-      </details>
-      <details class="job" name="career">
-        <summary>
-          <span class="job__period">Jun 2004 — Dec 2005</span>
-          <span class="job__role">Junior ETL Developer</span>
-          <span class="job__place">Anthesis Technologies, Bangalore, India</span>
-        </summary>
-        <ul><li>Built ETL pipelines with Informatica PowerCenter across Oracle and SQL Server.</li><li>Wrote SQL for extraction, transformation and data-quality checks.</li></ul>
-      </details>
+  <div class="flow" data-flow>
+    <div class="flow__pin">
+      <header class="section__rail">
+      <h2 data-i18n="hExperience" id="experience-heading" class="depth-text" data-tilt="10">Experience</h2>
+      </header>
+      <ol class="flow__track" aria-label="Career, most recent first" lang="en">
+        <li class="flow__card glass">
+        <p class="job__period">Jan 2026 — Present</p>
+        <h3>Chief Technology &amp; Innovation Officer</h3>
+        <p class="job__place">HelloPixels LLC, Dubai, UAE</p>
+        <ul class="ticks"><li>Define and execute the technology, innovation and digital-transformation strategy across the UAE &amp; GCC.</li><li>Lead the end-to-end engineering, product and delivery organisation — architects, developers, DevOps, QA and design.</li><li>Drive an applied-AI R&amp;D programme: generative &amp; agentic AI, LLM orchestration and AI-accelerated delivery.</li><li>Act as lead Solutions Architect on flagship enterprise web, mobile, AI, IoT and integration platforms.</li><li>Lead pre-sales and bid engineering for government, BFSI and logistics clients across the UAE &amp; KSA.</li><li>Champion compliance with NCA ECC, UAE PDPL and GCC data-residency requirements across deliveries.</li></ul>
+        </li>
+        <li class="flow__card glass">
+        <p class="job__period">Jan 2011 — Dec 2025</p>
+        <h3>IT Manager</h3>
+        <p class="job__place">V Zone International LLC, Dubai, UAE</p>
+        <ul class="ticks"><li>Spearheaded R&amp;D in IoT &amp; Telematics, delivering products that set new industry benchmarks.</li><li>Planned, deployed and managed scalable IT infrastructure with high availability and minimal downtime.</li><li>Led enterprise ERP, CRM, fleet-management and analytics implementations end-to-end.</li><li>Established cybersecurity protocols, security audits and data-protection compliance.</li><li>Built and mentored high-performing, cross-functional IT teams.</li></ul>
+        </li>
+        <li class="flow__card glass">
+        <p class="job__period">Sep 2009 — Dec 2010</p>
+        <h3>Senior Software Engineer</h3>
+        <p class="job__place">UST Global, Thiruvananthapuram, India</p>
+        <ul class="ticks"><li>Led design and development of complex .NET solutions with strong architecture and code quality.</li><li>Built and optimised SQL Server databases — T-SQL, ETL, indexing and data models.</li><li>Mentored junior developers and championed agile delivery.</li></ul>
+        </li>
+        <li class="flow__card glass">
+        <p class="job__period">Aug 2008 — Sep 2009</p>
+        <h3>Software Engineer</h3>
+        <p class="job__place">Dimensions Logisoft, Thiruvananthapuram, India</p>
+        <ul class="ticks"><li>Built ASP.NET / C# web applications and SQL Server data layers.</li><li>Contributed to code reviews, QA and technical documentation.</li></ul>
+        </li>
+        <li class="flow__card glass">
+        <p class="job__period">Dec 2005 — Aug 2008</p>
+        <h3>Software Engineer</h3>
+        <p class="job__place">Raizel Consulting, Thiruvananthapuram, India</p>
+        <ul class="ticks"><li>Developed ASP.NET web interfaces and SQL Server components.</li><li>Integrated client and server functionality; debugging and support.</li></ul>
+        </li>
+        <li class="flow__card glass">
+        <p class="job__period">Jun 2004 — Dec 2005</p>
+        <h3>Junior ETL Developer</h3>
+        <p class="job__place">Anthesis Technologies, Bangalore, India</p>
+        <ul class="ticks"><li>Built ETL pipelines with Informatica PowerCenter across Oracle and SQL Server.</li><li>Wrote SQL for extraction, transformation and data-quality checks.</li></ul>
+        </li>
+      </ol>
+      <div class="flow__dots" role="group" aria-label="Choose a card" data-flow-dots></div>
     </div>
   </div>
 </section>
@@ -318,36 +314,87 @@
   </header>
   <div class="section__body">
     <div class="pillars" lang="en">
-      <article class="pillar" data-tilt="7">
+      <article class="pillar glass" data-tilt="7">
         <h3>Solution Architecture</h3>
         <p>Designing multi-tenant, event-driven and microservices platforms with clean, domain-driven boundaries — balanced for scale, security, observability and cost.</p>
         <ul class="plain-tags"><li>Microservices</li><li>Event-Driven</li><li>Domain-Driven Design</li><li>Modular Monolith</li><li>Multi-Tenant SaaS</li><li>CQRS</li><li>API Gateway</li><li>Clean Architecture</li><li>Platform Engineering</li><li>Serverless &amp; Edge</li></ul>
       </article>
-      <article class="pillar" data-tilt="7">
+      <article class="pillar glass" data-tilt="7">
         <h3>AI &amp; Agentic Systems</h3>
         <p>Engineering the modern AI stack end to end — multi-agent and agentic systems, generative AI, RAG knowledge platforms, LLM orchestration and MCP tool-servers that turn frontier models into autonomous, production-grade products.</p>
         <ul class="plain-tags"><li>Multi-Agent Systems</li><li>Agentic RAG</li><li>GraphRAG</li><li>Model Context Protocol (MCP)</li><li>Agent-to-Agent (A2A)</li><li>Claude Agent SDK</li><li>OpenAI Agents SDK</li><li>LangGraph</li><li>CrewAI</li><li>AutoGen</li><li>Computer-Use Agents</li><li>Generative AI</li><li>Fine-Tuning (LoRA)</li><li>LLMOps &amp; Evals</li><li>Guardrails</li></ul>
       </article>
-      <article class="pillar" data-tilt="7">
+      <article class="pillar glass" data-tilt="7">
         <h3>Blockchain &amp; Web3</h3>
         <p>Smart-contract systems and decentralised apps — ERC-20/721 marketplaces, on-chain logic and IPFS storage across EVM and Solana ecosystems.</p>
         <ul class="plain-tags"><li>Solidity</li><li>Ethereum</li><li>Layer-2 (Base, Arbitrum)</li><li>Polygon</li><li>Solana</li><li>Account Abstraction</li><li>Tokenisation (RWA)</li><li>Decentralised Identity</li><li>Hardhat</li><li>Ethers.js</li><li>IPFS</li></ul>
       </article>
     </div>
-    <dl class="ledger ledger--skills" lang="en">
-      <div><dt>Agentic AI Frameworks</dt><dd>LangGraph, LangChain, CrewAI, AutoGen, LlamaIndex, Claude Agent SDK, OpenAI Agents SDK, MCP, A2A</dd></div>
-      <div><dt>GenAI &amp; Foundation Models</dt><dd>Claude, GPT, Gemini, Llama, Mistral, Phi, Whisper, Stable Diffusion, Hugging Face</dd></div>
-      <div><dt>LLMOps &amp; Evaluation</dt><dd>LangSmith, Langfuse, Ragas, Guardrails, Prompt Engineering, LoRA Fine-Tuning, Semantic Caching</dd></div>
-      <div><dt>AI-Native Engineering</dt><dd>Claude Code, Cursor, GitHub Copilot, v0, Lovable, Spec-Driven Development</dd></div>
-      <div><dt>Languages</dt><dd>C#, Python, TypeScript, Go, Rust, SQL, Kotlin, Elixir</dd></div>
-      <div><dt>Frontend</dt><dd>React, Next.js, Vue.js, SvelteKit, Astro, Blazor, Tailwind CSS, Flutter</dd></div>
-      <div><dt>Backend &amp; APIs</dt><dd>.NET Core, FastAPI, Node.js, GraphQL, gRPC, REST, Microservices, Webhooks</dd></div>
-      <div><dt>Data, Vector &amp; Streaming</dt><dd>PostgreSQL, pgvector, Pinecone, Neo4j, MongoDB, Redis, Apache Kafka, Spark, Apache Iceberg, Elasticsearch</dd></div>
-      <div><dt>Cloud, Platform &amp; Edge</dt><dd>AWS, Azure, GCP, Vercel, Cloudflare Workers, Docker, Kubernetes, Terraform, Argo CD, OpenTelemetry</dd></div>
-      <div><dt>Data &amp; ML Ops</dt><dd>Apache Airflow, Databricks, MLflow, TensorFlow, PyTorch, Scikit-Learn</dd></div>
-      <div><dt>IoT &amp; Telematics</dt><dd>MQTT, Node-RED, WebRTC, CANBUS, Raspberry Pi, Arduino, MQTTnet</dd></div>
-      <div><dt>Security &amp; Compliance</dt><dd>Keycloak, OAuth 2.0 / OIDC, Zero-Trust, Post-Quantum Readiness, ISO 42001, UAE PDPL, NCA ECC, SonarQube</dd></div>
-    </dl>
+    <div class="terminal glass" data-tabs lang="en" dir="ltr">
+      <div class="terminal__bar"><span class="terminal__lights" aria-hidden="true"></span><span class="terminal__title">skills</span></div>
+      <div class="terminal__tabs" role="tablist" aria-label="Skill areas">
+        <button type="button" role="tab" id="skill-tab-0" aria-controls="skill-panel-0" aria-selected="true">Agentic AI Frameworks</button>
+        <button type="button" role="tab" id="skill-tab-1" aria-controls="skill-panel-1" aria-selected="false">GenAI &amp; Foundation Models</button>
+        <button type="button" role="tab" id="skill-tab-2" aria-controls="skill-panel-2" aria-selected="false">LLMOps &amp; Evaluation</button>
+        <button type="button" role="tab" id="skill-tab-3" aria-controls="skill-panel-3" aria-selected="false">AI-Native Engineering</button>
+        <button type="button" role="tab" id="skill-tab-4" aria-controls="skill-panel-4" aria-selected="false">Languages</button>
+        <button type="button" role="tab" id="skill-tab-5" aria-controls="skill-panel-5" aria-selected="false">Frontend</button>
+        <button type="button" role="tab" id="skill-tab-6" aria-controls="skill-panel-6" aria-selected="false">Backend &amp; APIs</button>
+        <button type="button" role="tab" id="skill-tab-7" aria-controls="skill-panel-7" aria-selected="false">Data, Vector &amp; Streaming</button>
+        <button type="button" role="tab" id="skill-tab-8" aria-controls="skill-panel-8" aria-selected="false">Cloud, Platform &amp; Edge</button>
+        <button type="button" role="tab" id="skill-tab-9" aria-controls="skill-panel-9" aria-selected="false">Data &amp; ML Ops</button>
+        <button type="button" role="tab" id="skill-tab-10" aria-controls="skill-panel-10" aria-selected="false">IoT &amp; Telematics</button>
+        <button type="button" role="tab" id="skill-tab-11" aria-controls="skill-panel-11" aria-selected="false">Security &amp; Compliance</button>
+      </div>
+      <div class="terminal__panel" role="tabpanel" id="skill-panel-0" aria-labelledby="skill-tab-0" tabindex="0">
+        <p class="terminal__prompt"><span aria-hidden="true">&gt; </span>Agentic AI Frameworks <span class="terminal__count">9 in use</span></p>
+        <ul class="terminal__items"><li>LangGraph</li><li>LangChain</li><li>CrewAI</li><li>AutoGen</li><li>LlamaIndex</li><li>Claude Agent SDK</li><li>OpenAI Agents SDK</li><li>MCP</li><li>A2A</li></ul>
+      </div>
+      <div class="terminal__panel" role="tabpanel" id="skill-panel-1" aria-labelledby="skill-tab-1" tabindex="0">
+        <p class="terminal__prompt"><span aria-hidden="true">&gt; </span>GenAI &amp; Foundation Models <span class="terminal__count">9 in use</span></p>
+        <ul class="terminal__items"><li>Claude</li><li>GPT</li><li>Gemini</li><li>Llama</li><li>Mistral</li><li>Phi</li><li>Whisper</li><li>Stable Diffusion</li><li>Hugging Face</li></ul>
+      </div>
+      <div class="terminal__panel" role="tabpanel" id="skill-panel-2" aria-labelledby="skill-tab-2" tabindex="0">
+        <p class="terminal__prompt"><span aria-hidden="true">&gt; </span>LLMOps &amp; Evaluation <span class="terminal__count">7 in use</span></p>
+        <ul class="terminal__items"><li>LangSmith</li><li>Langfuse</li><li>Ragas</li><li>Guardrails</li><li>Prompt Engineering</li><li>LoRA Fine-Tuning</li><li>Semantic Caching</li></ul>
+      </div>
+      <div class="terminal__panel" role="tabpanel" id="skill-panel-3" aria-labelledby="skill-tab-3" tabindex="0">
+        <p class="terminal__prompt"><span aria-hidden="true">&gt; </span>AI-Native Engineering <span class="terminal__count">6 in use</span></p>
+        <ul class="terminal__items"><li>Claude Code</li><li>Cursor</li><li>GitHub Copilot</li><li>v0</li><li>Lovable</li><li>Spec-Driven Development</li></ul>
+      </div>
+      <div class="terminal__panel" role="tabpanel" id="skill-panel-4" aria-labelledby="skill-tab-4" tabindex="0">
+        <p class="terminal__prompt"><span aria-hidden="true">&gt; </span>Languages <span class="terminal__count">8 in use</span></p>
+        <ul class="terminal__items"><li>C#</li><li>Python</li><li>TypeScript</li><li>Go</li><li>Rust</li><li>SQL</li><li>Kotlin</li><li>Elixir</li></ul>
+      </div>
+      <div class="terminal__panel" role="tabpanel" id="skill-panel-5" aria-labelledby="skill-tab-5" tabindex="0">
+        <p class="terminal__prompt"><span aria-hidden="true">&gt; </span>Frontend <span class="terminal__count">8 in use</span></p>
+        <ul class="terminal__items"><li>React</li><li>Next.js</li><li>Vue.js</li><li>SvelteKit</li><li>Astro</li><li>Blazor</li><li>Tailwind CSS</li><li>Flutter</li></ul>
+      </div>
+      <div class="terminal__panel" role="tabpanel" id="skill-panel-6" aria-labelledby="skill-tab-6" tabindex="0">
+        <p class="terminal__prompt"><span aria-hidden="true">&gt; </span>Backend &amp; APIs <span class="terminal__count">8 in use</span></p>
+        <ul class="terminal__items"><li>.NET Core</li><li>FastAPI</li><li>Node.js</li><li>GraphQL</li><li>gRPC</li><li>REST</li><li>Microservices</li><li>Webhooks</li></ul>
+      </div>
+      <div class="terminal__panel" role="tabpanel" id="skill-panel-7" aria-labelledby="skill-tab-7" tabindex="0">
+        <p class="terminal__prompt"><span aria-hidden="true">&gt; </span>Data, Vector &amp; Streaming <span class="terminal__count">10 in use</span></p>
+        <ul class="terminal__items"><li>PostgreSQL</li><li>pgvector</li><li>Pinecone</li><li>Neo4j</li><li>MongoDB</li><li>Redis</li><li>Apache Kafka</li><li>Spark</li><li>Apache Iceberg</li><li>Elasticsearch</li></ul>
+      </div>
+      <div class="terminal__panel" role="tabpanel" id="skill-panel-8" aria-labelledby="skill-tab-8" tabindex="0">
+        <p class="terminal__prompt"><span aria-hidden="true">&gt; </span>Cloud, Platform &amp; Edge <span class="terminal__count">10 in use</span></p>
+        <ul class="terminal__items"><li>AWS</li><li>Azure</li><li>GCP</li><li>Vercel</li><li>Cloudflare Workers</li><li>Docker</li><li>Kubernetes</li><li>Terraform</li><li>Argo CD</li><li>OpenTelemetry</li></ul>
+      </div>
+      <div class="terminal__panel" role="tabpanel" id="skill-panel-9" aria-labelledby="skill-tab-9" tabindex="0">
+        <p class="terminal__prompt"><span aria-hidden="true">&gt; </span>Data &amp; ML Ops <span class="terminal__count">6 in use</span></p>
+        <ul class="terminal__items"><li>Apache Airflow</li><li>Databricks</li><li>MLflow</li><li>TensorFlow</li><li>PyTorch</li><li>Scikit-Learn</li></ul>
+      </div>
+      <div class="terminal__panel" role="tabpanel" id="skill-panel-10" aria-labelledby="skill-tab-10" tabindex="0">
+        <p class="terminal__prompt"><span aria-hidden="true">&gt; </span>IoT &amp; Telematics <span class="terminal__count">7 in use</span></p>
+        <ul class="terminal__items"><li>MQTT</li><li>Node-RED</li><li>WebRTC</li><li>CANBUS</li><li>Raspberry Pi</li><li>Arduino</li><li>MQTTnet</li></ul>
+      </div>
+      <div class="terminal__panel" role="tabpanel" id="skill-panel-11" aria-labelledby="skill-tab-11" tabindex="0">
+        <p class="terminal__prompt"><span aria-hidden="true">&gt; </span>Security &amp; Compliance <span class="terminal__count">8 in use</span></p>
+        <ul class="terminal__items"><li>Keycloak</li><li>OAuth 2.0 / OIDC</li><li>Zero-Trust</li><li>Post-Quantum Readiness</li><li>ISO 42001</li><li>UAE PDPL</li><li>NCA ECC</li><li>SonarQube</li></ul>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -406,91 +453,83 @@
 </section>
 
 <section class="section" id="projects" aria-labelledby="projects-heading" data-tilt-zone>
-  <header class="section__rail">
-    <h2 data-i18n="hProjects" id="projects-heading" class="depth-text" data-tilt="10">Featured Projects</h2>
-    <div class="stage stage--emblem" data-stage="emblem" data-emblem-layer="0" aria-hidden="true"></div>
-  </header>
-  <div class="section__body">
-    <ul class="projects" lang="en">
-      <li>
-        <a class="project" data-tilt="6" href="https://github.com/shenulal/clarity" target="_blank" rel="noopener">
-          <span class="project__kind">AI · SaaS</span>
-          <h3>Clarity<svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5M19 5l-8 8M11 7H6v11h11v-5"/></svg></h3>
-          <p>AI meeting assistant that transcribes calls and extracts decisions and action items, ready to sync to project tools.</p>
-          <span class="project__stack">Next.js 14, OpenAI Whisper, GPT-4, Prisma</span>
-          <div class="layers-used">
+  <div class="flow" data-flow>
+    <div class="flow__pin">
+      <header class="section__rail">
+      <h2 data-i18n="hProjects" id="projects-heading" class="depth-text" data-tilt="10">Featured Projects</h2>
+      </header>
+      <ol class="flow__track" aria-label="Featured projects" lang="en">
+        <li class="flow__card glass">
+        <p class="project__kind">AI · SaaS</p>
+        <h3><a class="project__link" href="https://github.com/shenulal/clarity" target="_blank" rel="noopener">Clarity<svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5M19 5l-8 8M11 7H6v11h11v-5"/></svg></a></h3>
+        <p>AI meeting assistant that transcribes calls and extracts decisions and action items, ready to sync to project tools.</p>
+        <p class="project__stack">Next.js 14, OpenAI Whisper, GPT-4, Prisma</p>
+        <div class="layers-used">
             <span class="mini-stack" aria-hidden="true"><span class="mini-stack__plate is-lit" data-layer="0"></span><span class="mini-stack__plate" data-layer="1"></span><span class="mini-stack__plate" data-layer="2"></span><span class="mini-stack__plate" data-layer="3"></span><span class="mini-stack__plate is-lit" data-layer="4"></span><span class="mini-stack__plate" data-layer="5"></span></span>
             <ul class="layers-used__names" aria-label="Architecture layers used"><li data-layer="0">Experience</li><li data-layer="4">Data &amp; AI</li></ul>
           </div>
-        </a>
-      </li>
-      <li>
-        <a class="project" data-tilt="6" href="https://github.com/shenulal/AIRI" target="_blank" rel="noopener">
-          <span class="project__kind">AI · Risk</span>
-          <h3>AIRI<svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5M19 5l-8 8M11 7H6v11h11v-5"/></svg></h3>
-          <p>AI Insights &amp; Risk Intelligence platform — ingests company data for sentiment, risk scoring and RAG executive summaries.</p>
-          <span class="project__stack">FastAPI, Elasticsearch, RAG, React</span>
-          <div class="layers-used">
+        </li>
+        <li class="flow__card glass">
+        <p class="project__kind">AI · Risk</p>
+        <h3><a class="project__link" href="https://github.com/shenulal/AIRI" target="_blank" rel="noopener">AIRI<svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5M19 5l-8 8M11 7H6v11h11v-5"/></svg></a></h3>
+        <p>AI Insights &amp; Risk Intelligence platform — ingests company data for sentiment, risk scoring and RAG executive summaries.</p>
+        <p class="project__stack">FastAPI, Elasticsearch, RAG, React</p>
+        <div class="layers-used">
             <span class="mini-stack" aria-hidden="true"><span class="mini-stack__plate is-lit" data-layer="0"></span><span class="mini-stack__plate" data-layer="1"></span><span class="mini-stack__plate is-lit" data-layer="2"></span><span class="mini-stack__plate" data-layer="3"></span><span class="mini-stack__plate is-lit" data-layer="4"></span><span class="mini-stack__plate" data-layer="5"></span></span>
             <ul class="layers-used__names" aria-label="Architecture layers used"><li data-layer="0">Experience</li><li data-layer="2">Services &amp; Agents</li><li data-layer="4">Data &amp; AI</li></ul>
           </div>
-        </a>
-      </li>
-      <li>
-        <a class="project" data-tilt="6" href="https://github.com/shenulal/LifeEcho-AI" target="_blank" rel="noopener">
-          <span class="project__kind">AI · Decisions</span>
-          <h3>LifeEcho AI<svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5M19 5l-8 8M11 7H6v11h11v-5"/></svg></h3>
-          <p>Predictive decision companion that generates and visualises future scenarios before you commit to a choice.</p>
-          <span class="project__stack">FastAPI, GPT-4, Next.js, Recharts</span>
-          <div class="layers-used">
+        </li>
+        <li class="flow__card glass">
+        <p class="project__kind">AI · Decisions</p>
+        <h3><a class="project__link" href="https://github.com/shenulal/LifeEcho-AI" target="_blank" rel="noopener">LifeEcho AI<svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5M19 5l-8 8M11 7H6v11h11v-5"/></svg></a></h3>
+        <p>Predictive decision companion that generates and visualises future scenarios before you commit to a choice.</p>
+        <p class="project__stack">FastAPI, GPT-4, Next.js, Recharts</p>
+        <div class="layers-used">
             <span class="mini-stack" aria-hidden="true"><span class="mini-stack__plate is-lit" data-layer="0"></span><span class="mini-stack__plate" data-layer="1"></span><span class="mini-stack__plate is-lit" data-layer="2"></span><span class="mini-stack__plate" data-layer="3"></span><span class="mini-stack__plate is-lit" data-layer="4"></span><span class="mini-stack__plate" data-layer="5"></span></span>
             <ul class="layers-used__names" aria-label="Architecture layers used"><li data-layer="0">Experience</li><li data-layer="2">Services &amp; Agents</li><li data-layer="4">Data &amp; AI</li></ul>
           </div>
-        </a>
-      </li>
-      <li>
-        <a class="project" data-tilt="6" href="https://github.com/shenulal/PocketGenie" target="_blank" rel="noopener">
-          <span class="project__kind">Mobile · AI</span>
-          <h3>PocketGenie<svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5M19 5l-8 8M11 7H6v11h11v-5"/></svg></h3>
-          <p>Offline-first mobile productivity assistant with semantic search and AI task prioritisation.</p>
-          <span class="project__stack">Flutter, FastAPI, Milvus</span>
-          <div class="layers-used">
+        </li>
+        <li class="flow__card glass">
+        <p class="project__kind">Mobile · AI</p>
+        <h3><a class="project__link" href="https://github.com/shenulal/PocketGenie" target="_blank" rel="noopener">PocketGenie<svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5M19 5l-8 8M11 7H6v11h11v-5"/></svg></a></h3>
+        <p>Offline-first mobile productivity assistant with semantic search and AI task prioritisation.</p>
+        <p class="project__stack">Flutter, FastAPI, Milvus</p>
+        <div class="layers-used">
             <span class="mini-stack" aria-hidden="true"><span class="mini-stack__plate is-lit" data-layer="0"></span><span class="mini-stack__plate" data-layer="1"></span><span class="mini-stack__plate is-lit" data-layer="2"></span><span class="mini-stack__plate" data-layer="3"></span><span class="mini-stack__plate is-lit" data-layer="4"></span><span class="mini-stack__plate" data-layer="5"></span></span>
             <ul class="layers-used__names" aria-label="Architecture layers used"><li data-layer="0">Experience</li><li data-layer="2">Services &amp; Agents</li><li data-layer="4">Data &amp; AI</li></ul>
           </div>
-        </a>
-      </li>
-      <li>
-        <a class="project" data-tilt="6" href="https://github.com/shenulal/SmartCity-Data-Platform" target="_blank" rel="noopener">
-          <span class="project__kind">Big Data</span>
-          <h3>SmartCity Data Platform<svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5M19 5l-8 8M11 7H6v11h11v-5"/></svg></h3>
-          <p>End-to-end IoT big-data pipeline: ingest → process → warehouse → visualise across streaming and batch.</p>
-          <span class="project__stack">Kafka, Spark, Hive, Airflow</span>
-          <div class="layers-used">
+        </li>
+        <li class="flow__card glass">
+        <p class="project__kind">Big Data</p>
+        <h3><a class="project__link" href="https://github.com/shenulal/SmartCity-Data-Platform" target="_blank" rel="noopener">SmartCity Data Platform<svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5M19 5l-8 8M11 7H6v11h11v-5"/></svg></a></h3>
+        <p>End-to-end IoT big-data pipeline: ingest → process → warehouse → visualise across streaming and batch.</p>
+        <p class="project__stack">Kafka, Spark, Hive, Airflow</p>
+        <div class="layers-used">
             <span class="mini-stack" aria-hidden="true"><span class="mini-stack__plate" data-layer="0"></span><span class="mini-stack__plate" data-layer="1"></span><span class="mini-stack__plate is-lit" data-layer="2"></span><span class="mini-stack__plate is-lit" data-layer="3"></span><span class="mini-stack__plate is-lit" data-layer="4"></span><span class="mini-stack__plate" data-layer="5"></span></span>
             <ul class="layers-used__names" aria-label="Architecture layers used"><li data-layer="2">Services &amp; Agents</li><li data-layer="3">Event Backbone</li><li data-layer="4">Data &amp; AI</li></ul>
           </div>
-        </a>
-      </li>
-      <li>
-        <a class="project" data-tilt="6" href="https://github.com/shenulal/EduChainNFT" target="_blank" rel="noopener">
-          <span class="project__kind">Blockchain</span>
-          <h3>EduChainNFT<svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5M19 5l-8 8M11 7H6v11h11v-5"/></svg></h3>
-          <p>Full ERC-20 / ERC-721 NFT marketplace on Ethereum with IPFS metadata and Hardhat test coverage.</p>
-          <span class="project__stack">Solidity, Ethers.js, Hardhat, IPFS</span>
-          <div class="layers-used">
+        </li>
+        <li class="flow__card glass">
+        <p class="project__kind">Blockchain</p>
+        <h3><a class="project__link" href="https://github.com/shenulal/EduChainNFT" target="_blank" rel="noopener">EduChainNFT<svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5M19 5l-8 8M11 7H6v11h11v-5"/></svg></a></h3>
+        <p>Full ERC-20 / ERC-721 NFT marketplace on Ethereum with IPFS metadata and Hardhat test coverage.</p>
+        <p class="project__stack">Solidity, Ethers.js, Hardhat, IPFS</p>
+        <div class="layers-used">
             <span class="mini-stack" aria-hidden="true"><span class="mini-stack__plate is-lit" data-layer="0"></span><span class="mini-stack__plate" data-layer="1"></span><span class="mini-stack__plate is-lit" data-layer="2"></span><span class="mini-stack__plate" data-layer="3"></span><span class="mini-stack__plate is-lit" data-layer="4"></span><span class="mini-stack__plate is-lit" data-layer="5"></span></span>
             <ul class="layers-used__names" aria-label="Architecture layers used"><li data-layer="0">Experience</li><li data-layer="2">Services &amp; Agents</li><li data-layer="4">Data &amp; AI</li><li data-layer="5">Platform</li></ul>
           </div>
-        </a>
-      </li>
-    </ul>
+        </li>
+      </ol>
+      <div class="flow__dots" role="group" aria-label="Choose a card" data-flow-dots></div>
+    </div>
+  </div>
+  <div class="section__body">
     <div class="cases" aria-labelledby="cases-heading">
       <header class="cases__header">
         <h3 data-i18n="hCases" id="cases-heading">Case Studies</h3>
         <p data-i18n="casesSub">How selected platforms were framed, designed and delivered.</p>
       </header>
-      <article class="case" lang="en">
+      <article class="case glass" lang="en">
         <h4><a href="https://github.com/shenulal/clarity" target="_blank" rel="noopener">Clarity</a> <span>AI · SaaS</span></h4>
         <dl>
           <div><dt data-i18n="challenge">Challenge</dt><dd>Teams lose decisions and follow-ups across long meetings and scattered notes.</dd></div>
@@ -498,7 +537,7 @@
           <div><dt data-i18n="result">Result</dt><dd>Recordings become summaries, decisions and owner-assigned action items, ready to sync to project tools.</dd></div>
         </dl>
       </article>
-      <article class="case" lang="en">
+      <article class="case glass" lang="en">
         <h4><a href="https://github.com/shenulal/AIRI" target="_blank" rel="noopener">AIRI</a> <span>AI · Risk</span></h4>
         <dl>
           <div><dt data-i18n="challenge">Challenge</dt><dd>Leaders need a fast, evidence-backed view of risk across large volumes of company data.</dd></div>
@@ -506,7 +545,7 @@
           <div><dt data-i18n="result">Result</dt><dd>Sentiment, risk scoring and executive summaries in a single React dashboard.</dd></div>
         </dl>
       </article>
-      <article class="case" lang="en">
+      <article class="case glass" lang="en">
         <h4><a href="https://github.com/shenulal/SmartCity-Data-Platform" target="_blank" rel="noopener">SmartCity Data Platform</a> <span>Big Data</span></h4>
         <dl>
           <div><dt data-i18n="challenge">Challenge</dt><dd>City-scale IoT sensors produce streaming and batch data that must be analysed together.</dd></div>
@@ -526,19 +565,19 @@
   </header>
   <div class="section__body">
     <div class="pillars pillars--lab" lang="en">
-      <article class="pillar" data-tilt="7">
+      <article class="pillar glass" data-tilt="7">
         <p class="pillar__status"><span class="pulse" aria-hidden="true"></span><span data-i18n="inRD">In R&amp;D</span></p>
         <h3>Agentic Operations Copilot</h3>
         <p>Multi-agent workflows that use MCP tool-servers to automate enterprise back-office processes, with human-in-the-loop approval.</p>
         <ul class="plain-tags"><li>LangGraph</li><li>MCP</li><li>A2A</li><li>Claude Agent SDK</li></ul>
       </article>
-      <article class="pillar" data-tilt="7">
+      <article class="pillar glass" data-tilt="7">
         <p class="pillar__status"><span class="pulse" aria-hidden="true"></span><span data-i18n="inRD">In R&amp;D</span></p>
         <h3>Edge AI for Telematics</h3>
         <p>Small language and vision models running on in-vehicle hardware for real-time driver and fleet insights.</p>
         <ul class="plain-tags"><li>On-device SLMs</li><li>Computer vision</li><li>MQTT</li><li>CANBUS</li></ul>
       </article>
-      <article class="pillar" data-tilt="7">
+      <article class="pillar glass" data-tilt="7">
         <p class="pillar__status"><span class="pulse" aria-hidden="true"></span><span data-i18n="inRD">In R&amp;D</span></p>
         <h3>Tokenisation &amp; Digital Identity</h3>
         <p>Account-abstraction wallets and Layer-2 smart contracts for asset tokenisation and verifiable credentials.</p>
