@@ -697,7 +697,7 @@ body { background: var(--ink-sunken); }
 /* About */
 .about { display: grid; gap: 2rem 3rem; align-items: center; }
 .about__model { position: relative; display: grid; gap: 0.5rem; min-width: 0; max-width: 34rem; width: 100%; margin-inline: auto; }
-.about__summary { padding: clamp(1.25rem, 3vw, 2.25rem); font-size: var(--text-lg); line-height: 1.55; }
+.about__summary { padding: clamp(1.25rem, 3vw, 2.25rem); font-size: var(--text-base); line-height: 1.7; }
 .stat-tiles { display: grid; gap: 1rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .stat-tiles > div { position: relative; overflow: hidden; display: grid; gap: 0.2rem; justify-items: center; text-align: center; padding: 1.4rem 1rem 1.5rem; }
 .stat-tiles > div::after { content: ""; position: absolute; inset: auto 0 0; height: 3px; background: var(--accent-gradient); }
