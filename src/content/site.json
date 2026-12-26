@@ -470,6 +470,13 @@
   ],
   "projects": [
     {
+      "badge": "Live · Developer Tools",
+      "name": "Release Radar",
+      "desc": "Live, searchable board of new software versions and newly launched tools from 120+ release feeds and product suites — labelled by category and licence, refreshed hourly.",
+      "stack": ["Python", "GitHub Actions", "Vercel", "JavaScript"],
+      "url": "https://www.releaseradar.wiki"
+    },
+    {
       "badge": "AI · SaaS",
       "name": "Clarity",
       "desc": "AI meeting assistant that transcribes calls and extracts decisions and action items, ready to sync to project tools.",
@@ -600,6 +607,10 @@
     }
   ],
   "stackLayers": {
+    "JavaScript": 0,
+    "Vercel": 1,
+    "Python": 4,
+    "GitHub Actions": 5,
     "Next.js 14": 0,
     "Next.js": 0,
     "React": 0,
