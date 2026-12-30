@@ -73,3 +73,27 @@ test('html helpers escape text and reject unknown keys', () => {
   assert.throws(() => tr({}, 'missing'), /Missing string/);
   assert.throws(() => icon('nope'), /Unknown icon/);
 });
+
+test('every technology tile points at a self-contained logo that ships with the site', async () => {
+  const tiles = (html.match(/<div class="tech-tile /g) ?? []).length;
+  const logos = [...html.matchAll(/<div class="tech-tile [^"]*">\s*<img src="(assets\/logos\/[a-z-]+\.svg)"/g)].map((m) => m[1]);
+  assert.ok(tiles > 0);
+  assert.equal(logos.length, tiles, 'a technology tile has no logo');
+  assert.equal(new Set(logos).size, logos.length, 'a logo is used twice');
+  for (const logo of logos) {
+    const svg = await readFile(path.join(ROOT, logo), 'utf8');
+    assert.doesNotMatch(svg, /<script|<image|<foreignObject|@import|\son[a-z]+\s*=/i, `${logo} carries active or embedded content`);
+    // links and paint references may only point inside the file itself
+    const references = [...svg.matchAll(/href\s*=\s*["']?([^"'\s>]*)|url\(\s*["']?([^"')\s]*)/gi)].map((m) => m[1] ?? m[2]);
+    for (const reference of references) assert.ok(reference.startsWith('#'), `${logo} points outside itself: ${reference}`);
+  }
+});
+
+test('skill groups are named once and list each skill once', () => {
+  const names = site.skillGroups.map((group) => group.name);
+  assert.equal(new Set(names).size, names.length);
+  for (const group of site.skillGroups) {
+    assert.ok(group.items.length > 0, `${group.name} is empty`);
+    assert.equal(new Set(group.items).size, group.items.length, `${group.name} repeats a skill`);
+  }
+});

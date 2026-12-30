@@ -5,10 +5,10 @@ import { SITE } from './head.mjs';
 // Grouped by discipline so the ring reads as segments of one practice.
 const TECH_GROUPS = [
   { slug: 'languages', label: 'Languages and runtimes', items: [['.NET', 'dotnet'], ['Python', 'python'], ['TypeScript', 'typescript'], ['Go', 'go'], ['Node.js', 'nodejs']] },
-  { slug: 'frontend', label: 'Frontend', items: [['React', 'react']] },
+  { slug: 'frontend', label: 'Frontend and mobile', items: [['React', 'react'], ['Next.js', 'nextjs'], ['Tailwind CSS', 'tailwindcss'], ['Vite', 'vite'], ['Flutter', 'flutter']] },
   { slug: 'apis', label: 'APIs', items: [['FastAPI', 'fastapi'], ['GraphQL', 'graphql']] },
-  { slug: 'cloud', label: 'Cloud and platform', items: [['Docker', 'docker'], ['Kubernetes', 'kubernetes'], ['Terraform', 'terraform'], ['AWS', 'aws'], ['Azure', 'azure'], ['Google Cloud', 'google-cloud']] },
-  { slug: 'data', label: 'Data and AI', items: [['PostgreSQL', 'postgresql'], ['TensorFlow', 'tensorflow'], ['PyTorch', 'pytorch']] },
+  { slug: 'cloud', label: 'Cloud and platform', items: [['Docker', 'docker'], ['Kubernetes', 'kubernetes'], ['Terraform', 'terraform'], ['AWS', 'aws'], ['Azure', 'azure'], ['Google Cloud', 'google-cloud'], ['Vercel', 'vercel'], ['GitHub Actions', 'github-actions']] },
+  { slug: 'data', label: 'Data and AI', items: [['PostgreSQL', 'postgresql'], ['Supabase', 'supabase'], ['Redis', 'redis'], ['Apache Kafka', 'kafka'], ['TensorFlow', 'tensorflow'], ['PyTorch', 'pytorch']] },
   { slug: 'web3', label: 'Web3', items: [['Solidity', 'solidity']] },
 ];
 

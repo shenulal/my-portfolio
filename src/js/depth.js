@@ -39,7 +39,10 @@ const initTilt = () => {
 const initTechRing = () => {
   const ring = document.querySelector('[data-tech-ring]');
   if (!ring) return;
-  [...ring.querySelectorAll('li')].forEach((tile, index) => tile.style.setProperty('--i', String(index)));
+  const tiles = [...ring.querySelectorAll('li')];
+  // the stylesheet spaces the tiles, sizes the ring and paces the spin from this count
+  ring.style.setProperty('--n', String(tiles.length));
+  tiles.forEach((tile, index) => tile.style.setProperty('--i', String(index)));
   ring.classList.add('is-3d');
 
   // Motion that runs on its own must be stoppable without a mouse: the ring takes keyboard focus (which pauses it,

@@ -451,12 +451,14 @@ a:hover { color: var(--signal); text-decoration-color: currentColor; }
 .contact__lead .stage--emblem { margin-block: 0 1.5rem; margin-inline-start: -1rem; }
 
 /* Technology ring. Without the script (or with reduced motion) it is a plain wrapped list. */
-/* 18 tiles at 20deg each: the radius that seats them edge to edge is about 3.15 tile widths */
-.tech-ring { --tile: clamp(8rem, 14vw, 12.5rem); --radius: calc(var(--tile) * 3.15); position: relative; }
-.tech-ring__track { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+/* depth.js counts the tiles into --n. Each tile needs about 1.1 tile widths of arc, so the radius that seats them
+   edge to edge is n * 0.175 tile widths (3.15 for 18 tiles), and the spin lasts long enough to keep one pace.
+   The tilt eases as the ring widens, so the front tiles stay at one height inside the clipped band. */
+.tech-ring { --n: 18; --tile: clamp(8rem, 14vw, 12.5rem); --radius: calc(var(--tile) * var(--n) * 0.175); --tilt: calc(-96deg / var(--n)); position: relative; }
+.tech-ring__track { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; }
 .tech-tile {
   --group: var(--signal);
-  display: grid; gap: 0.15rem; justify-items: start; align-content: start; width: var(--tile); min-height: calc(var(--tile) * 0.92); padding: 0.9rem 1rem 1rem;
+  display: grid; gap: 0.15rem; justify-items: start; align-content: start; text-align: start; width: var(--tile); min-height: calc(var(--tile) * 0.92); padding: 0.9rem 1rem 1rem;
   background: linear-gradient(160deg, var(--ink-raised), var(--ink-sunken));
   border: 1px solid var(--line-strong); border-block-end: 3px solid var(--group); border-radius: 12px;
   box-shadow: 0 18px 40px rgb(4 8 36 / 0.4);
@@ -479,7 +481,7 @@ a:hover { color: var(--signal); text-decoration-color: currentColor; }
 }
 .tech-ring.is-3d .tech-ring__track {
   display: block; position: absolute; inset: 0; transform-style: preserve-3d;
-  animation: ring-spin 80s linear infinite;
+  animation: ring-spin calc(var(--n) * 4.4s) linear infinite;
 }
 /* pauses under the pointer, while it has keyboard focus, and when tapped or clicked (depth.js toggles is-paused) */
 .tech-ring.is-3d:hover .tech-ring__track, .tech-ring.is-3d:focus-visible .tech-ring__track, .tech-ring.is-paused .tech-ring__track { animation-play-state: paused; }
@@ -488,12 +490,12 @@ a:hover { color: var(--signal); text-decoration-color: currentColor; }
   position: absolute; left: 50%; top: 50%; width: var(--tile);
   margin-inline-start: calc(var(--tile) / -2);
   backface-visibility: hidden;
-  transform: translateY(-50%) rotateY(calc(var(--i) * 20deg)) translateZ(var(--radius));
+  transform: translateY(-50%) rotateY(calc(var(--i) * 360deg / var(--n))) translateZ(var(--radius));
 }
 .tech-ring.is-3d li:hover .tech-tile { transform: scale(1.1); border-color: var(--group); }
 @keyframes ring-spin {
-  from { transform: translateZ(calc(var(--radius) * -1)) rotateX(-6deg) rotateY(0deg); }
-  to { transform: translateZ(calc(var(--radius) * -1)) rotateX(-6deg) rotateY(-360deg); }
+  from { transform: translateZ(calc(var(--radius) * -1)) rotateX(var(--tilt)) rotateY(0deg); }
+  to { transform: translateZ(calc(var(--radius) * -1)) rotateX(var(--tilt)) rotateY(-360deg); }
 }
 @media (max-width: 40em) {
   .tech-tile { padding: 0.75rem 0.8rem 0.85rem; }

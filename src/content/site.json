@@ -6,8 +6,8 @@
       "l": "Years in Technology"
     },
     {
-      "n": "60+",
-      "l": "Open-Source Repos"
+      "n": "100+",
+      "l": "GitHub Repositories"
     },
     {
       "n": "12+",
@@ -245,8 +245,10 @@
         "LlamaIndex",
         "Claude Agent SDK",
         "OpenAI Agents SDK",
+        "Vercel AI SDK",
         "MCP",
-        "A2A"
+        "A2A",
+        "Flowise"
       ]
     },
     {
@@ -279,10 +281,13 @@
       "name": "AI-Native Engineering",
       "items": [
         "Claude Code",
+        "Agent Skills",
+        "MCP Servers",
         "Cursor",
         "GitHub Copilot",
-        "v0",
         "Lovable",
+        "v0",
+        "Stitch",
         "Spec-Driven Development"
       ]
     },
@@ -292,10 +297,13 @@
         "C#",
         "Python",
         "TypeScript",
+        "JavaScript",
         "Go",
         "Rust",
         "SQL",
         "Kotlin",
+        "Swift",
+        "Dart",
         "Elixir"
       ]
     },
@@ -304,12 +312,26 @@
       "items": [
         "React",
         "Next.js",
+        "TanStack Start",
+        "TanStack Query",
+        "Vite",
+        "Tailwind CSS",
+        "shadcn/ui",
+        "Three.js",
         "Vue.js",
         "SvelteKit",
         "Astro",
-        "Blazor",
-        "Tailwind CSS",
-        "Flutter"
+        "Blazor"
+      ]
+    },
+    {
+      "name": "Mobile & Cross-Platform",
+      "items": [
+        "React Native",
+        "Flutter",
+        ".NET MAUI",
+        "Swift",
+        "Kotlin"
       ]
     },
     {
@@ -318,11 +340,14 @@
         ".NET Core",
         "FastAPI",
         "Node.js",
+        "Supabase",
         "GraphQL",
         "gRPC",
         "REST",
+        "Webhooks",
         "Microservices",
-        "Webhooks"
+        "Prisma",
+        "Drizzle ORM"
       ]
     },
     {
@@ -330,6 +355,9 @@
       "items": [
         "PostgreSQL",
         "pgvector",
+        "PostGIS",
+        "TimescaleDB",
+        "DuckDB",
         "Pinecone",
         "Neo4j",
         "MongoDB",
@@ -350,8 +378,10 @@
         "Cloudflare Workers",
         "Docker",
         "Kubernetes",
+        "Helm",
         "Terraform",
         "Argo CD",
+        "GitHub Actions",
         "OpenTelemetry"
       ]
     },
@@ -360,10 +390,37 @@
       "items": [
         "Apache Airflow",
         "Databricks",
+        "Snowflake",
+        "dbt",
         "MLflow",
         "TensorFlow",
         "PyTorch",
         "Scikit-Learn"
+      ]
+    },
+    {
+      "name": "Quality & Testing",
+      "items": [
+        "Vitest",
+        "Playwright",
+        "Postman",
+        "Selenium",
+        "NUnit",
+        "SonarQube"
+      ]
+    },
+    {
+      "name": "Platforms & Automation",
+      "items": [
+        "ERPNext",
+        "Odoo",
+        "Zoho CRM",
+        "Activepieces",
+        "Apache Superset",
+        "Grafana",
+        "Power BI",
+        "UiPath",
+        "Power Automate"
       ]
     },
     {
@@ -473,7 +530,12 @@
       "badge": "Live · Developer Tools",
       "name": "Release Radar",
       "desc": "Live, searchable board of new software versions and newly launched tools from 120+ release feeds and product suites — labelled by category and licence, refreshed hourly.",
-      "stack": ["Python", "GitHub Actions", "Vercel", "JavaScript"],
+      "stack": [
+        "Python",
+        "GitHub Actions",
+        "Vercel",
+        "JavaScript"
+      ],
       "url": "https://www.releaseradar.wiki"
     },
     {
